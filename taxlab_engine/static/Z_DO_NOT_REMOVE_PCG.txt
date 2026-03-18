@@ -1,0 +1,974 @@
+Numero_Compte|Libelle_Compte|Longueur|Racine_2|Racine_3|Racine_4|Racine_5|Racine_6|Type_2050|Type_2051|Type_2052|Type_2053|Parent_Enfant|Parent_2|Parent_3|Parent_4|Parent_5|Parent_direct|Parent_complet
+10|Capital et réserves|2|10|100|1000|10000|100000|0|100000|0|0|PARENT|0|0|0|0|0|0
+11|Report à nouveau (solde créditeur ou débiteur)|2|11|110|1100|11000|110000|0|110000|0|0|PARENT|0|0|0|0|0|0
+12|Résultat de l'exercice (bénéfice ou perte)|2|12|120|1200|12000|120000|0|120000|0|0|PARENT|0|0|0|0|0|0
+13|Subventions d'investissement|2|13|130|1300|13000|130000|0|130000|0|0|PARENT|0|0|0|0|0|0
+14|Provisions réglementées|2|14|140|1400|14000|140000|0|140000|0|0|PARENT|0|0|0|0|0|0
+15|Provisions pour risques et charges|2|15|150|1500|15000|150000|0|150000|0|0|PARENT|0|0|0|0|0|0
+16|Emprunts et dettes assimilées|2|16|160|1600|16000|160000|0|160000|0|0|PARENT|0|0|0|0|0|0
+17|Dettes rattachées à des participations|2|17|170|1700|17000|170000|0|170000|0|0|PARENT|0|0|0|0|0|0
+18|Comptes de liaison des établissements et sociétés en participation|2|18|180|1800|18000|180000|0|170000|0|0|PARENT|0|0|0|0|0|0
+20|Immobilisations incorporelles|2|20|200|2000|20000|200000|200000|0|0|0|PARENT|0|0|0|0|0|0
+21|Immobilisations corporelles|2|21|210|2100|21000|210000|210000|0|0|0|PARENT|0|0|0|0|0|0
+22|Immobilisations mises en concession|2|22|220|2200|22000|220000|220000|0|0|0|ENFANT|0|0|0|0|0|0
+23|Immobilisations en cours|2|23|230|2300|23000|230000|230000|0|0|0|PARENT|0|0|0|0|0|0
+25|Parts dans des entreprises liées et créances sur des entreprises liées|2|25|250|2500|25000|250000|250000|0|0|0|ENFANT|0|0|0|0|0|0
+26|Participations et créances rattachées à des participations|2|26|260|2600|26000|260000|250000|0|0|0|PARENT|0|0|0|0|0|0
+27|Autres immobilisations financières|2|27|270|2700|27000|270000|270000|0|0|0|PARENT|0|0|0|0|0|0
+28|Amortissements des immobilisations|2|28|280|2800|28000|280000|280000|0|0|0|PARENT|0|0|0|0|0|0
+29|Dépréciations des immobilisations|2|29|290|2900|29000|290000|290000|0|0|0|PARENT|0|0|0|0|0|0
+31|Matières premières (et fournitures)|2|31|310|3100|31000|310000|300000|0|0|0|PARENT|0|0|0|0|0|0
+32|Autres approvisionnements|2|32|320|3200|32000|320000|300000|0|0|0|PARENT|0|0|0|0|0|0
+33|En-cours de production de biens|2|33|330|3300|33000|330000|330000|0|0|0|PARENT|0|0|0|0|0|0
+34|En-cours de production de services|2|34|340|3400|34000|340000|340000|0|0|0|PARENT|0|0|0|0|0|0
+35|Stocks de produits|2|35|350|3500|35000|350000|350000|0|0|0|PARENT|0|0|0|0|0|0
+36|Compte à ouvrir, le cas échéant, sous l'intitulé " stocks provenant d'immobilisations "|2|36|360|3600|36000|360000|350000|0|0|0|ENFANT|0|0|0|0|0|0
+37|Stocks de marchandises|2|37|370|3700|37000|370000|370000|0|0|0|PARENT|0|0|0|0|0|0
+38|Lorsque l'entité tient un inventaire permanent en comptabilité générale, le compte 38 peut être utilisé pour comptabiliser les stocks en voie d'acheminement, mis en dépôt ou donnés en consignation|2|38|380|3800|38000|380000|370000|0|0|0|ENFANT|0|0|0|0|0|0
+39|Provisions pour dépréciation des stocks et en-cours|2|39|390|3900|39000|390000|390000|0|0|0|PARENT|0|0|0|0|0|0
+40|Fournisseurs et comptes rattachés|2|40|400|4000|40000|400000|400000|400000|0|0|PARENT|0|0|0|0|0|0
+41|Clients et comptes rattachés|2|41|410|4100|41000|410000|410000|410000|0|0|PARENT|0|0|0|0|0|0
+42|Personnel et comptes rattachés|2|42|420|4200|42000|420000|420000|420000|0|0|PARENT|0|0|0|0|0|0
+43|Sécurité sociale et autres organismes sociaux|2|43|430|4300|43000|430000|430000|430000|0|0|PARENT|0|0|0|0|0|0
+44|État et autres collectivités publiques|2|44|440|4400|44000|440000|440000|440000|0|0|PARENT|0|0|0|0|0|0
+45|Groupe et associés|2|45|450|4500|45000|450000|450000|450000|0|0|PARENT|0|0|0|0|0|0
+46|Débiteurs divers et créditeurs divers|2|46|460|4600|46000|460000|460000|0|0|0|PARENT|0|0|0|0|0|0
+47|Comptes transitoires ou d'attente|2|47|470|4700|47000|470000|470000|470000|0|0|PARENT|0|0|0|0|0|0
+48|Comptes de régularisation|2|48|480|4800|48000|480000|480000|0|0|0|PARENT|0|0|0|0|0|0
+49|Provisions pour dépréciation des comptes de tiers|2|49|490|4900|49000|490000|490000|0|0|0|PARENT|0|0|0|0|0|0
+50|Valeurs mobilières de placement|2|50|500|5000|50000|500000|500000|0|0|0|PARENT|0|0|0|0|0|0
+51|Banques, établissements financiers et assimilés|2|51|510|5100|51000|510000|510000|0|0|0|PARENT|0|0|0|0|0|0
+52|Instruments de trésorerie|2|52|520|5200|52000|520000|520000|0|0|0|ENFANT|0|0|0|0|0|0
+53|Caisse|2|53|530|5300|53000|530000|520000|0|0|0|PARENT|0|0|0|0|0|0
+54|Régies d'avance et accréditifs|2|54|540|5400|54000|540000|520000|0|0|0|ENFANT|0|0|0|0|0|0
+58|Virements internes|2|58|580|5800|58000|580000|520000|0|0|0|ENFANT|0|0|0|0|0|0
+59|Provisions pour dépréciation des comptes financiers|2|59|590|5900|59000|590000|590000|0|0|0|PARENT|0|0|0|0|0|0
+60|Achats (sauf 603)|2|60|600|6000|60000|600000|0|600000|600000|0|PARENT|0|0|0|0|0|0
+61|Services extérieurs|2|61|610|6100|61000|610000|0|600000|610000|0|PARENT|0|0|0|0|0|0
+61|Autres charges externes|2|61|610|6100|61000|610000|0|600000|610000|0|PARENT|0|0|0|0|0|0
+62|Autres services extérieurs|2|62|620|6200|62000|620000|0|600000|620000|0|PARENT|0|0|0|0|0|0
+62|Autres charges externes|2|62|620|6200|62000|620000|0|600000|620000|0|PARENT|0|0|0|0|0|0
+63|Impôts, taxes et versements assimilés|2|63|630|6300|63000|630000|0|600000|630000|0|PARENT|0|0|0|0|0|0
+64|Charges de personnel|2|64|640|6400|64000|640000|0|600000|640000|0|PARENT|0|0|0|0|0|0
+65|Autres charges de gestion courante|2|65|650|6500|65000|650000|0|600000|650000|0|PARENT|0|0|0|0|0|0
+66|Charges financières|2|66|660|6600|66000|660000|0|600000|660000|0|PARENT|0|0|0|0|0|0
+67|Charges exceptionnelles|2|67|670|6700|67000|670000|0|600000|0|670000|PARENT|0|0|0|0|0|0
+68|Dotations aux amortissements et aux provisions|2|68|680|6800|68000|680000|0|600000|680000|0|PARENT|0|0|0|0|0|0
+69|Participation des salariés - impôts sur les bénéfices et assimilés|2|69|690|6900|69000|690000|0|600000|0|690000|PARENT|0|0|0|0|0|0
+70|Ventes de produits fabriqués, prestations de services, marchandises|2|70|700|7000|70000|700000|0|600000|700000|0|PARENT|0|0|0|0|0|0
+71|Production stockée (ou déstockage)|2|71|710|7100|71000|710000|0|600000|710000|0|PARENT|0|0|0|0|0|0
+72|Production immobilisée|2|72|720|7200|72000|720000|0|600000|720000|0|PARENT|0|0|0|0|0|0
+74|Subventions d'exploitation|2|74|740|7400|74000|740000|0|600000|740000|0|ENFANT|0|0|0|0|0|0
+75|Autres produits de gestion courante|2|75|750|7500|75000|750000|0|600000|750000|0|PARENT|0|0|0|0|0|0
+76|Produits financiers|2|76|760|7600|76000|760000|0|600000|760000|0|PARENT|0|0|0|0|0|0
+77|Produits exceptionnels|2|77|770|7700|77000|770000|0|600000|0|770000|PARENT|0|0|0|0|0|0
+78|Reprises sur amortissements et provisions|2|78|780|7800|78000|780000|0|600000|780000|0|PARENT|0|0|0|0|0|0
+79|Transferts de charges|2|79|790|7900|79000|790000|0|600000|790000|790000|PARENT|0|0|0|0|0|0
+80|Engagements|2|80|800|8000|80000|800000|0|0|0|0|PARENT|0|0|0|0|0|0
+88|Résultat en instance d'affectation|2|88|880|8800|88000|880000|0|0|0|0|ENFANT|0|0|0|0|0|0
+89|Bilan|2|89|890|8900|89000|890000|0|0|0|0|ENFANT|0|0|0|0|0|0
+101|Capital|3|10|101|1010|10100|101000|0|100000|0|0|PARENT|10|0|0|0|10|10
+104|Primes liées au capital social|3|10|104|1040|10400|104000|0|104000|0|0|PARENT|10|0|0|0|10|10
+105|Ecarts de réévaluation|3|10|105|1050|10500|105000|0|105000|0|0|PARENT|10|0|0|0|10|10
+106|Réserves|3|10|106|1060|10600|106000|0|106000|0|0|PARENT|10|0|0|0|10|10
+107|Ecart d'équivalence|3|10|107|1070|10700|107000|0|106800|0|0|ENFANT|10|0|0|0|10|10
+108|Compte de l'exploitant|3|10|108|1080|10800|108000|0|108000|0|0|ENFANT|10|0|0|0|10|10
+109|Actionnaires : capital souscrit - non appelé|3|10|109|1090|10900|109000|109000|0|0|0|ENFANT|10|0|0|0|10|10
+110|Report à nouveau (solde créditeur)|3|11|110|1100|11000|110000|0|110000|0|0|PARENT|11|0|0|0|11|11
+119|Report à nouveau (solde débiteur)|3|11|119|1190|11900|119000|0|110000|0|0|ENFANT|11|0|0|0|11|11
+120|Résultat de l'exercice (bénéfice)|3|12|120|1200|12000|120000|0|120000|0|0|PARENT|12|0|0|0|12|12
+129|Résultat de l'exercice (perte)|3|12|129|1290|12900|129000|0|120000|0|0|ENFANT|12|0|0|0|12|12
+131|Subventions d'équipement|3|13|131|1310|13100|131000|0|130000|0|0|PARENT|13|0|0|0|13|13
+138|Autres subventions d'investissement (même ventilation que celle du compte 131)|3|13|138|1380|13800|138000|0|130000|0|0|ENFANT|13|0|0|0|13|13
+139|Subventions d'investissement inscrites au compte de résultat|3|13|139|1390|13900|139000|0|130000|0|0|PARENT|13|0|0|0|13|13
+142|Provisions réglementées relatives aux immobilisations|3|14|142|1420|14200|142000|0|140000|0|0|PARENT|14|0|0|0|14|14
+143|Provisions réglementées relatives aux stocks|3|14|143|1430|14300|143000|0|140000|0|0|PARENT|14|0|0|0|14|14
+144|Provisions réglementées relatives aux autres éléments de l'actif|3|14|144|1440|14400|144000|0|140000|0|0|ENFANT|14|0|0|0|14|14
+145|Amortissements dérogatoires|3|14|145|1450|14500|145000|0|140000|0|0|ENFANT|14|0|0|0|14|14
+146|Provision spéciale de réévaluation|3|14|146|1460|14600|146000|0|140000|0|0|ENFANT|14|0|0|0|14|14
+147|Plus-values réinvesties|3|14|147|1470|14700|147000|0|140000|0|0|ENFANT|14|0|0|0|14|14
+148|Autres provisions réglementées|3|14|148|1480|14800|148000|0|140000|0|0|ENFANT|14|0|0|0|14|14
+151|Provisions pour risques|3|15|151|1510|15100|151000|0|150000|0|0|PARENT|15|0|0|0|15|15
+153|Provisions pour pensions et obligations similaires|3|15|153|1530|15300|153000|0|153000|0|0|ENFANT|15|0|0|0|15|15
+154|Provisions pour restructurations|3|15|154|1540|15400|154000|0|153000|0|0|ENFANT|15|0|0|0|15|15
+155|Provisions pour impôts|3|15|155|1550|15500|155000|0|153000|0|0|ENFANT|15|0|0|0|15|15
+156|Provisions pour renouvellement des immobilisations (entreprises concessionnaires)|3|15|156|1560|15600|156000|0|153000|0|0|ENFANT|15|0|0|0|15|15
+157|Provisions pour charges à répartir sur plusieurs exercices|3|15|157|1570|15700|157000|0|153000|0|0|PARENT|15|0|0|0|15|15
+158|Autres provisions pour charges|3|15|158|1580|15800|158000|0|153000|0|0|PARENT|15|0|0|0|15|15
+161|Emprunts obligataires convertibles|3|16|161|1610|16100|161000|0|160000|0|0|ENFANT|16|0|0|0|16|16
+163|Autres emprunts obligataires|3|16|163|1630|16300|163000|0|163000|0|0|ENFANT|16|0|0|0|16|16
+164|Emprunts auprès des établissements de crédit|3|16|164|1640|16400|164000|0|164000|0|0|ENFANT|16|0|0|0|16|16
+165|Dépôts et cautionnements reçus|3|16|165|1650|16500|165000|0|165000|0|0|PARENT|16|0|0|0|16|16
+166|Participation des salariés aux résultats|3|16|166|1660|16600|166000|0|166000|0|0|PARENT|16|0|0|0|16|16
+167|Emprunts et dettes assortis de conditions particulières|3|16|167|1670|16700|167000|0|167000|0|0|PARENT|16|0|0|0|16|16
+168|Autres emprunts et dettes assimilées|3|16|168|1680|16800|168000|0|167500|0|0|PARENT|16|0|0|0|16|16
+169|Primes de remboursement des obligations|3|16|169|1690|16900|169000|169000|0|0|0|ENFANT|16|0|0|0|16|16
+171|Dettes rattachées à des participations (groupe)|3|17|171|1710|17100|171000|0|170000|0|0|ENFANT|17|0|0|0|17|17
+174|Dettes rattachées à des participations (hors groupe)|3|17|174|1740|17400|174000|0|170000|0|0|ENFANT|17|0|0|0|17|17
+178|Dettes rattachées à des sociétés en participation|3|17|178|1780|17800|178000|0|170000|0|0|PARENT|17|0|0|0|17|17
+181|Comptes de liaison des établissements|3|18|181|1810|18100|181000|0|170000|0|0|ENFANT|18|0|0|0|18|18
+186|Biens et prestations de services échangés entre établissements (charges)|3|18|186|1860|18600|186000|0|170000|0|0|ENFANT|18|0|0|0|18|18
+187|Biens et prestations de services échangés entre établissements (produits)|3|18|187|1870|18700|187000|0|170000|0|0|ENFANT|18|0|0|0|18|18
+188|Comptes de liaison des sociétés en participation|3|18|188|1880|18800|188000|0|170000|0|0|ENFANT|18|0|0|0|18|18
+201|Frais d'établissement|3|20|201|2010|20100|201000|200000|0|0|0|PARENT|20|0|0|0|20|20
+203|Frais de recherche et de développement|3|20|203|2030|20300|203000|203000|0|0|0|ENFANT|20|0|0|0|20|20
+205|Concessions et droits similaires, brevets, licences, marques, procédés, logiciels, droits et valeurs similaires|3|20|205|2050|20500|205000|205000|0|0|0|ENFANT|20|0|0|0|20|20
+206|Droit au bail|3|20|206|2060|20600|206000|206000|0|0|0|ENFANT|20|0|0|0|20|20
+207|Fonds commercial|3|20|207|2070|20700|207000|206000|0|0|0|ENFANT|20|0|0|0|20|20
+208|Autres immobilisations incorporelles|3|20|208|2080|20800|208000|208000|0|0|0|ENFANT|20|0|0|0|20|20
+211|Terrains|3|21|211|2110|21100|211000|210000|0|0|0|PARENT|21|0|0|0|21|21
+212|Agencements et aménagements de terrains (même ventilation que celle du compte 211)|3|21|212|2120|21200|212000|210000|0|0|0|ENFANT|21|0|0|0|21|21
+213|Constructions|3|21|213|2130|21300|213000|213000|0|0|0|PARENT|21|0|0|0|21|21
+214|Constructions sur sol d'autrui (même ventilation que celle du compte 213)|3|21|214|2140|21400|214000|213000|0|0|0|ENFANT|21|0|0|0|21|21
+215|Installations techniques, matériels et outillage industriels|3|21|215|2150|21500|215000|215000|0|0|0|PARENT|21|0|0|0|21|21
+218|Autres immobilisations corporelles|3|21|218|2180|21800|218000|218000|0|0|0|PARENT|21|0|0|0|21|21
+231|Immobilisations corporelles en cours|3|23|231|2310|23100|231000|230000|0|0|0|PARENT|23|0|0|0|23|23
+232|Immobilisations incorporelles en cours|3|23|232|2320|23200|232000|232000|0|0|0|ENFANT|23|0|0|0|23|23
+237|Avances et acomptes versés sur immobilisations incorporelles|3|23|237|2370|23700|237000|237000|0|0|0|ENFANT|23|0|0|0|23|23
+238|Avances et acomptes versés sur commandes d'immobilisations corporelles|3|23|238|2380|23800|238000|238000|0|0|0|PARENT|23|0|0|0|23|23
+261|Titres de participation|3|26|261|2610|26100|261000|250000|0|0|0|PARENT|26|0|0|0|26|26
+266|Autres formes de participation|3|26|266|2660|26600|266000|263000|0|0|0|ENFANT|26|0|0|0|26|26
+267|Créances rattachées à des participations|3|26|267|2670|26700|267000|267000|0|0|0|PARENT|26|0|0|0|26|26
+268|Créances rattachées à des sociétés en participation|3|26|268|2680|26800|268000|267000|0|0|0|PARENT|26|0|0|0|26|26
+269|Versements restant à effectuer sur titres de participation non libérés|3|26|269|2690|26900|269000|0|269000|0|0|ENFANT|26|0|0|0|26|26
+271|Titres immobilisés autres que les titres immobilisés de l'activité de portefeuille (droit de propriété)|3|27|271|2710|27100|271000|270000|0|0|0|PARENT|27|0|0|0|27|27
+272|Titres immobilisés (droit de créance)|3|27|272|2720|27200|272000|270000|0|0|0|PARENT|27|0|0|0|27|27
+273|Titres immobilisés de l'activité de portefeuille|3|27|273|2730|27300|273000|270000|0|0|0|ENFANT|27|0|0|0|27|27
+274|Prêts|3|27|274|2740|27400|274000|274000|0|0|0|PARENT|27|0|0|0|27|27
+275|Dépôts et cautionnements versés|3|27|275|2750|27500|275000|275000|0|0|0|PARENT|27|0|0|0|27|27
+276|Autres créances immobilisées|3|27|276|2760|27600|276000|275000|0|0|0|PARENT|27|0|0|0|27|27
+277|(Actions propres ou parts propres)|3|27|277|2770|27700|277000|276850|0|0|0|PARENT|27|0|0|0|27|27
+279|Versements restant à effectuer sur titres immobilisés non libérés|3|27|279|2790|27900|279000|0|279000|0|0|ENFANT|27|0|0|0|27|27
+280|Amortissements des immobilisations incorporelles|3|28|280|2800|28000|280000|280000|0|0|0|PARENT|28|0|0|0|28|28
+281|Amortissements des immobilisations corporelles|3|28|281|2810|28100|281000|281000|0|0|0|PARENT|28|0|0|0|28|28
+282|Amortissements des immobilisations mises en concession|3|28|282|2820|28200|282000|282000|0|0|0|ENFANT|28|0|0|0|28|28
+290|Dépréciations des immobilisations incorporelles|3|29|290|2900|29000|290000|290000|0|0|0|PARENT|29|0|0|0|29|29
+291|Dépréciations des immobilisations corporelles (même ventilation que celle du compte 21)|3|29|291|2910|29100|291000|291000|0|0|0|PARENT|29|0|0|0|29|29
+292|Dépréciations des immobilisations mises en concession|3|29|292|2920|29200|292000|292000|0|0|0|ENFANT|29|0|0|0|29|29
+293|Dépréciations des immobilisations en cours|3|29|293|2930|29300|293000|293000|0|0|0|PARENT|29|0|0|0|29|29
+296|Provisions pour dépréciation des participations et créances rattachées à des participations|3|29|296|2960|29600|296000|296000|0|0|0|PARENT|29|0|0|0|29|29
+297|Provisions pour dépréciation des autres immobilisations financières|3|29|297|2970|29700|297000|297000|0|0|0|PARENT|29|0|0|0|29|29
+311|Matières (ou groupe) A|3|31|311|3110|31100|311000|300000|0|0|0|ENFANT|31|0|0|0|31|31
+312|Matières (ou groupe) B|3|31|312|3120|31200|312000|300000|0|0|0|ENFANT|31|0|0|0|31|31
+317|Fournitures A, B, C,|3|31|317|3170|31700|317000|300000|0|0|0|ENFANT|31|0|0|0|31|31
+321|Matières consommables|3|32|321|3210|32100|321000|300000|0|0|0|PARENT|32|0|0|0|32|32
+322|Fournitures consommables|3|32|322|3220|32200|322000|300000|0|0|0|PARENT|32|0|0|0|32|32
+326|Emballages|3|32|326|3260|32600|326000|300000|0|0|0|PARENT|32|0|0|0|32|32
+331|Produits en cours|3|33|331|3310|33100|331000|330000|0|0|0|PARENT|33|0|0|0|33|33
+335|Travaux en cours|3|33|335|3350|33500|335000|330000|0|0|0|PARENT|33|0|0|0|33|33
+341|Etudes en cours|3|34|341|3410|34100|341000|340000|0|0|0|PARENT|34|0|0|0|34|34
+345|Prestations de services en cours|3|34|345|3450|34500|345000|340000|0|0|0|PARENT|34|0|0|0|34|34
+351|Produits intermédiaires|3|35|351|3510|35100|351000|350000|0|0|0|PARENT|35|0|0|0|35|35
+355|Produits finis|3|35|355|3550|35500|355000|350000|0|0|0|PARENT|35|0|0|0|35|35
+358|Produits résiduels (ou matières de récupération)|3|35|358|3580|35800|358000|350000|0|0|0|PARENT|35|0|0|0|35|35
+371|Marchandises (ou groupe) A|3|37|371|3710|37100|371000|370000|0|0|0|ENFANT|37|0|0|0|37|37
+372|Marchandises (ou groupe) B|3|37|372|3720|37200|372000|370000|0|0|0|ENFANT|37|0|0|0|37|37
+391|Provisions pour dépréciation des matières premières (et fournitures)|3|39|391|3910|39100|391000|390000|0|0|0|PARENT|39|0|0|0|39|39
+392|Provisions pour dépréciation des autres approvisionnements|3|39|392|3920|39200|392000|390000|0|0|0|PARENT|39|0|0|0|39|39
+393|Provisions pour dépréciation des en-cours de production de biens|3|39|393|3930|39300|393000|393000|0|0|0|PARENT|39|0|0|0|39|39
+394|Provisions pour dépréciation des en-cours de production de services|3|39|394|3940|39400|394000|394000|0|0|0|PARENT|39|0|0|0|39|39
+395|Provisions pour dépréciation des stocks de produits|3|39|395|3950|39500|395000|395000|0|0|0|PARENT|39|0|0|0|39|39
+397|Provisions pour dépréciation des stocks de marchandises|3|39|397|3970|39700|397000|397000|0|0|0|PARENT|39|0|0|0|39|39
+400|Fournisseurs et Comptes rattachés|3|40|400|4000|40000|400000|400000|400000|0|0|PARENT|40|0|0|0|40|40
+401|Fournisseurs|3|40|401|4010|40100|401000|400000|400000|0|0|PARENT|40|0|0|0|40|40
+403|Fournisseurs - Effets à payer|3|40|403|4030|40300|403000|400000|400000|0|0|ENFANT|40|0|0|0|40|40
+404|Fournisseurs d'immobilisations|3|40|404|4040|40400|404000|400000|404000|0|0|PARENT|40|0|0|0|40|40
+405|Fournisseurs d'immobilisations - Effets à payer|3|40|405|4050|40500|405000|400000|404000|0|0|ENFANT|40|0|0|0|40|40
+408|Fournisseurs - Factures non parvenues|3|40|408|4080|40800|408000|400000|408000|0|0|PARENT|40|0|0|0|40|40
+409|Fournisseurs débiteurs|3|40|409|4090|40900|409000|409000|0|0|0|PARENT|40|0|0|0|40|40
+410|Clients et comptes rattachés|3|41|410|4100|41000|410000|410000|410000|0|0|PARENT|41|0|0|0|41|41
+411|Clients|3|41|411|4110|41100|411000|410000|410000|0|0|PARENT|41|0|0|0|41|41
+413|Clients - Effets à recevoir|3|41|413|4130|41300|413000|410000|410000|0|0|ENFANT|41|0|0|0|41|41
+416|Clients douteux ou litigieux|3|41|416|4160|41600|416000|410000|410000|0|0|ENFANT|41|0|0|0|41|41
+418|Clients - Produits non encore facturés|3|41|418|4180|41800|418000|418000|410000|0|0|PARENT|41|0|0|0|41|41
+419|Clients créditeurs|3|41|419|4190|41900|419000|0|419000|0|0|PARENT|41|0|0|0|41|41
+421|Personnel - Rémunérations dues|3|42|421|4210|42100|421000|420000|420000|0|0|ENFANT|42|0|0|0|42|42
+422|Comités d'entreprises, d'établissement, ...|3|42|422|4220|42200|422000|420000|420000|0|0|ENFANT|42|0|0|0|42|42
+424|Participation des salariés aux résultats|3|42|424|4240|42400|424000|420000|420000|0|0|PARENT|42|0|0|0|42|42
+425|Personnel - Avances et acomptes|3|42|425|4250|42500|425000|420000|420000|0|0|ENFANT|42|0|0|0|42|42
+426|Personnel - Dépôts|3|42|426|4260|42600|426000|0|426000|0|0|ENFANT|42|0|0|0|42|42
+427|Personnel - Oppositions|3|42|427|4270|42700|427000|0|426000|0|0|ENFANT|42|0|0|0|42|42
+428|Personnel - Charges à payer et produits à recevoir|3|42|428|4280|42800|428000|0|426000|0|0|PARENT|42|0|0|0|42|42
+431|Sécurité sociale|3|43|431|4310|43100|431000|430000|430000|0|0|ENFANT|43|0|0|0|43|43
+437|Autres organismes sociaux|3|43|437|4370|43700|437000|430000|430000|0|0|ENFANT|43|0|0|0|43|43
+438|Organismes sociaux - Charges à payer et produits à recevoir|3|43|438|4380|43800|438000|430000|430000|0|0|PARENT|43|0|0|0|43|43
+441|État - Subventions à recevoir|3|44|441|4410|44100|441000|440000|440000|0|0|PARENT|44|0|0|0|44|44
+442|Etat - Impôts et taxes recouvrables sur des tiers|3|44|442|4420|44200|442000|440000|440000|0|0|PARENT|44|0|0|0|44|44
+443|Opérations particulières avec l'Etat, les collectivités publiques, les organismes internationaux|3|44|443|4430|44300|443000|440000|440000|0|0|PARENT|44|0|0|0|44|44
+444|Etat - Impôts sur les bénéfices|3|44|444|4440|44400|444000|440000|440000|0|0|ENFANT|44|0|0|0|44|44
+445|Etat - Taxes sur le chiffre d'affaires|3|44|445|4450|44500|445000|440000|440000|0|0|PARENT|44|0|0|0|44|44
+446|Obligations cautionnées|3|44|446|4460|44600|446000|440000|440000|0|0|ENFANT|44|0|0|0|44|44
+447|Autres impôts, taxes et versements assimilés|3|44|447|4470|44700|447000|440000|440000|0|0|ENFANT|44|0|0|0|44|44
+448|Etat - Charges à payer et produits à recevoir|3|44|448|4480|44800|448000|440000|440000|0|0|PARENT|44|0|0|0|44|44
+449|Quotas d'émission à restituer à l'Etat|3|44|449|4490|44900|449000|440000|440000|0|0|ENFANT|44|0|0|0|44|44
+451|Groupe|3|45|451|4510|45100|451000|450000|450000|0|0|ENFANT|45|0|0|0|45|45
+455|Associés - Comptes courants|3|45|455|4550|45500|455000|455000|455000|0|0|PARENT|45|0|0|0|45|45
+456|Associés - Opérations sur le capital|3|45|456|4560|45600|456000|455000|455000|0|0|PARENT|45|0|0|0|45|45
+457|Associés - Dividendes à payer|3|45|457|4570|45700|457000|456300|455000|0|0|ENFANT|45|0|0|0|45|45
+458|Associés - Opérations faites en commun et en G.I.E.|3|45|458|4580|45800|458000|456300|455000|0|0|PARENT|45|0|0|0|45|45
+462|Créances sur cessions d'immobilisations|3|46|462|4620|46200|462000|460000|0|0|0|ENFANT|46|0|0|0|46|46
+464|Dettes sur acquisitions de valeurs mobilières de placement|3|46|464|4640|46400|464000|0|464000|0|0|ENFANT|46|0|0|0|46|46
+465|Créances sur cessions de valeurs mobilières de placement|3|46|465|4650|46500|465000|465000|0|0|0|ENFANT|46|0|0|0|46|46
+467|Autres comptes débiteurs ou créditeurs|3|46|467|4670|46700|467000|467000|467000|0|0|ENFANT|46|0|0|0|46|46
+468|Divers - Charges à payer et produits à recevoir|3|46|468|4680|46800|468000|0|468000|0|0|PARENT|46|0|0|0|46|46
+471|Comptes d'attente|3|47|471|4710|47100|471000|470000|470000|0|0|ENFANT|47|0|0|0|47|47
+472|Comptes d'attente|3|47|472|4720|47200|472000|470000|470000|0|0|ENFANT|47|0|0|0|47|47
+473|Comptes d'attente|3|47|473|4730|47300|473000|470000|470000|0|0|ENFANT|47|0|0|0|47|47
+474|Comptes d'attente|3|47|474|4740|47400|474000|470000|470000|0|0|ENFANT|47|0|0|0|47|47
+475|Comptes d'attente|3|47|475|4750|47500|475000|470000|470000|0|0|ENFANT|47|0|0|0|47|47
+476|Différence de conversion - Actif|3|47|476|4760|47600|476000|476000|0|0|0|PARENT|47|0|0|0|47|47
+477|Différences de conversion - Passif|3|47|477|4770|47700|477000|0|477000|0|0|PARENT|47|0|0|0|47|47
+478|Autres comptes transitoires|3|47|478|4780|47800|478000|478000|478000|0|0|ENFANT|47|0|0|0|47|47
+481|Charges à répartir sur plusieurs exercices|3|48|481|4810|48100|481000|480000|0|0|0|PARENT|48|0|0|0|48|48
+486|Charges constatées d'avance|3|48|486|4860|48600|486000|486000|0|0|0|ENFANT|48|0|0|0|48|48
+487|Produits constatés d'avance|3|48|487|4870|48700|487000|0|487000|0|0|ENFANT|48|0|0|0|48|48
+488|Comptes de répartition périodique des charges et des produits|3|48|488|4880|48800|488000|0|487000|0|0|PARENT|48|0|0|0|48|48
+489|Quotas d'émission alloués par l'Etat|3|48|489|4890|48900|489000|0|487000|0|0|ENFANT|48|0|0|0|48|48
+491|Provisions pour dépréciation des comptes de clients|3|49|491|4910|49100|491000|491000|0|0|0|ENFANT|49|0|0|0|49|49
+495|Provisions pour dépréciation des comptes du groupe et des associés|3|49|495|4950|49500|495000|495000|0|0|0|PARENT|49|0|0|0|49|49
+496|Provisions pour dépréciation des comptes de débiteurs divers|3|49|496|4960|49600|496000|495000|0|0|0|PARENT|49|0|0|0|49|49
+501|Parts dans des entreprises liées|3|50|501|5010|50100|501000|500000|0|0|0|ENFANT|50|0|0|0|50|50
+502|Actions propres|3|50|502|5020|50200|502000|500000|0|0|0|ENFANT|50|0|0|0|50|50
+503|Actions|3|50|503|5030|50300|503000|500000|0|0|0|PARENT|50|0|0|0|50|50
+504|Autres titres conférant un droit de propriété|3|50|504|5040|50400|504000|500000|0|0|0|ENFANT|50|0|0|0|50|50
+505|Obligations et bons émis par la société et rachetés par elle|3|50|505|5050|50500|505000|500000|0|0|0|ENFANT|50|0|0|0|50|50
+506|Obligations|3|50|506|5060|50600|506000|500000|0|0|0|PARENT|50|0|0|0|50|50
+507|Bons du Trésor et bons de caisse à court terme|3|50|507|5070|50700|507000|500000|0|0|0|ENFANT|50|0|0|0|50|50
+508|Autres valeurs mobilières de placement et autres créances assimilées|3|50|508|5080|50800|508000|500000|0|0|0|PARENT|50|0|0|0|50|50
+509|Versements restant à effectuer sur valeurs mobilières de placement non libérées|3|50|509|5090|50900|509000|0|509000|0|0|ENFANT|50|0|0|0|50|50
+511|Valeurs à l'encaissement|3|51|511|5110|51100|511000|510000|0|0|0|PARENT|51|0|0|0|51|51
+512|Banques|3|51|512|5120|51200|512000|512000|512000|0|0|PARENT|51|0|0|0|51|51
+514|Chèques postaux|3|51|514|5140|51400|514000|514000|512000|0|0|ENFANT|51|0|0|0|51|51
+515|Caisses  du Trésor et des établissements publics|3|51|515|5150|51500|515000|515000|0|0|0|ENFANT|51|0|0|0|51|51
+516|Sociétés de bourse|3|51|516|5160|51600|516000|515000|0|0|0|ENFANT|51|0|0|0|51|51
+517|Autres organismes financiers|3|51|517|5170|51700|517000|517000|517000|0|0|ENFANT|51|0|0|0|51|51
+518|Intérêts courus|3|51|518|5180|51800|518000|0|518000|0|0|PARENT|51|0|0|0|51|51
+519|Concours bancaires courants|3|51|519|5190|51900|519000|0|519000|0|0|PARENT|51|0|0|0|51|51
+531|Caisse siège social|3|53|531|5310|53100|531000|520000|0|0|0|PARENT|53|0|0|0|53|53
+532|Caisse succursale (ou usine) A|3|53|532|5320|53200|532000|520000|0|0|0|ENFANT|53|0|0|0|53|53
+533|Caisse succursale (ou usine) B|3|53|533|5330|53300|533000|520000|0|0|0|ENFANT|53|0|0|0|53|53
+590|Provisions pour dépréciation des valeurs mobilières de placement|3|59|590|5900|59000|590000|590000|0|0|0|PARENT|59|0|0|0|59|59
+601|Achats stockés - Matières premières (et fournitures)|3|60|601|6010|60100|601000|0|600000|600000|0|PARENT|60|0|0|0|60|60
+602|Achats stockés - Autres approvisionnements|3|60|602|6020|60200|602000|0|600000|600000|0|PARENT|60|0|0|0|60|60
+603|Variations des stocks (approvisionnements et marchandises)|3|60|603|6030|60300|603000|0|600000|603000|0|PARENT|60|0|0|0|60|60
+604|Achats d'études et prestations de services|3|60|604|6040|60400|604000|0|600000|604000|0|ENFANT|60|0|0|0|60|60
+605|Achats de matériel, équipements et travaux|3|60|605|6050|60500|605000|0|600000|605000|0|ENFANT|60|0|0|0|60|60
+606|Achats non stockés de matière et fournitures|3|60|606|6060|60600|606000|0|600000|606000|0|PARENT|60|0|0|0|60|60
+607|Achats de marchandises|3|60|607|6070|60700|607000|0|600000|607000|0|PARENT|60|0|0|0|60|60
+608|(Compte réservé, le cas échéant, à la récapitulation des frais accessoires incorporés aux achats)|3|60|608|6080|60800|608000|0|600000|607000|0|ENFANT|60|0|0|0|60|60
+609|Rabais, remises et ristournes obtenus sur achats|3|60|609|6090|60900|609000|0|600000|609000|0|PARENT|60|0|0|0|60|60
+611|Sous-traitance générale|3|61|611|6110|61100|611000|0|600000|610000|0|ENFANT|61|0|0|0|61|61
+612|Redevances de crédit-bail|3|61|612|6120|61200|612000|0|600000|612000|0|PARENT|61|0|0|0|61|61
+613|Locations|3|61|613|6130|61300|613000|0|600000|613000|0|PARENT|61|0|0|0|61|61
+614|Charges locatives et de copropriété|3|61|614|6140|61400|614000|0|600000|614000|0|ENFANT|61|0|0|0|61|61
+615|Entretien et réparations|3|61|615|6150|61500|615000|0|600000|615000|0|PARENT|61|0|0|0|61|61
+616|Primes d'assurances|3|61|616|6160|61600|616000|0|600000|616000|0|PARENT|61|0|0|0|61|61
+617|Etudes et recherches|3|61|617|6170|61700|617000|0|600000|617000|0|ENFANT|61|0|0|0|61|61
+618|Divers|3|61|618|6180|61800|618000|0|600000|618000|0|PARENT|61|0|0|0|61|61
+619|Rabais, remises et ristournes obtenus sur services extérieurs|3|61|619|6190|61900|619000|0|600000|619000|0|ENFANT|61|0|0|0|61|61
+621|Personnel extérieur à l'entreprise|3|62|621|6210|62100|621000|0|600000|620000|0|PARENT|62|0|0|0|62|62
+622|Rémunérations d'intermédiaires et honoraires|3|62|622|6220|62200|622000|0|600000|622000|0|PARENT|62|0|0|0|62|62
+623|Publicité, publications, relations publiques|3|62|623|6230|62300|623000|0|600000|623000|0|PARENT|62|0|0|0|62|62
+624|Transports de biens et transports collectifs du personnel|3|62|624|6240|62400|624000|0|600000|624000|0|PARENT|62|0|0|0|62|62
+625|Déplacements, missions et réceptions|3|62|625|6250|62500|625000|0|600000|625000|0|PARENT|62|0|0|0|62|62
+626|Frais postaux et de télécommunications|3|62|626|6260|62600|626000|0|600000|626000|0|ENFANT|62|0|0|0|62|62
+627|Services bancaires et assimilés|3|62|627|6270|62700|627000|0|600000|627000|0|PARENT|62|0|0|0|62|62
+628|Divers|3|62|628|6280|62800|628000|0|600000|628000|0|PARENT|62|0|0|0|62|62
+629|Rabais, remises et ristournes obtenus sur autres services extérieurs|3|62|629|6290|62900|629000|0|600000|629000|0|ENFANT|62|0|0|0|62|62
+631|Impôts, taxes et versements assimilés sur rémunérations (administrations des impôts)|3|63|631|6310|63100|631000|0|600000|630000|0|PARENT|63|0|0|0|63|63
+633|Impôts, taxes et versements assimilés sur rémunérations (autres organismes)|3|63|633|6330|63300|633000|0|600000|630000|0|PARENT|63|0|0|0|63|63
+635|Autres impôts, taxes et versements assimilés (administrations des impôts)|3|63|635|6350|63500|635000|0|600000|635000|0|PARENT|63|0|0|0|63|63
+637|Autres impôts, taxes et versements assimilés (autres organismes)|3|63|637|6370|63700|637000|0|600000|635000|0|PARENT|63|0|0|0|63|63
+641|Rémunérations du personnel|3|64|641|6410|64100|641000|0|600000|640000|0|PARENT|64|0|0|0|64|64
+644|Rémunération du travail de l'exploitant|3|64|644|6440|64400|644000|0|600000|640000|0|ENFANT|64|0|0|0|64|64
+645|Charges de sécurité sociale et de prévoyance|3|64|645|6450|64500|645000|0|600000|645000|0|PARENT|64|0|0|0|64|64
+646|Cotisations sociales personnelles de l'exploitant|3|64|646|6460|64600|646000|0|600000|645000|0|ENFANT|64|0|0|0|64|64
+647|Autres charges sociales|3|64|647|6470|64700|647000|0|600000|645000|0|PARENT|64|0|0|0|64|64
+648|Autres charges de personnel|3|64|648|6480|64800|648000|0|600000|648000|0|ENFANT|64|0|0|0|64|64
+651|Redevances pour concessions, brevets, licences, marques, procédés, logiciels, droits et valeurs similaires|3|65|651|6510|65100|651000|0|600000|650000|0|PARENT|65|0|0|0|65|65
+653|Jetons de présence|3|65|653|6530|65300|653000|0|600000|650000|0|ENFANT|65|0|0|0|65|65
+654|Pertes sur créances irrécouvrables|3|65|654|6540|65400|654000|0|600000|650000|0|PARENT|65|0|0|0|65|65
+655|Quote-part de résultat sur opérations faites en commun|3|65|655|6550|65500|655000|0|600000|655000|0|PARENT|65|0|0|0|65|65
+658|Charges diverses de gestion courante|3|65|658|6580|65800|658000|0|600000|656000|0|ENFANT|65|0|0|0|65|65
+661|Charges d'intérêts|3|66|661|6610|66100|661000|0|600000|660000|0|PARENT|66|0|0|0|66|66
+664|Pertes sur créances liées à des participations|3|66|664|6640|66400|664000|0|600000|660000|0|ENFANT|66|0|0|0|66|66
+665|Escomptes accordés|3|66|665|6650|66500|665000|0|600000|660000|0|ENFANT|66|0|0|0|66|66
+666|Pertes de change|3|66|666|6660|66600|666000|0|600000|666000|0|ENFANT|66|0|0|0|66|66
+667|Charges nettes sur cessions de valeurs mobilières de placement|3|66|667|6670|66700|667000|0|600000|667000|0|ENFANT|66|0|0|0|66|66
+668|Autres charges financières|3|66|668|6680|66800|668000|0|600000|668000|0|ENFANT|66|0|0|0|66|66
+671|Charges exceptionnelles sur opérations de gestion|3|67|671|6710|67100|671000|0|600000|0|670000|PARENT|67|0|0|0|67|67
+672|(Compte à la disposition des entités pour enregistrer, en cours d'exercice, les charges sur exercices antérieurs)|3|67|672|6720|67200|672000|0|600000|0|670000|ENFANT|67|0|0|0|67|67
+675|Valeurs comptables des éléments d'actif cédés|3|67|675|6750|67500|675000|0|600000|0|675000|PARENT|67|0|0|0|67|67
+678|Autres charges exceptionnelles|3|67|678|6780|67800|678000|0|600000|0|675000|PARENT|67|0|0|0|67|67
+681|Dotations aux amortissements et aux provisions - Charges d'exploitation|3|68|681|6810|68100|681000|0|600000|680000|0|PARENT|68|0|0|0|68|68
+686|Dotations aux amortissements et aux provisions - Charges financières|3|68|686|6860|68600|686000|0|600000|686000|0|PARENT|68|0|0|0|68|68
+687|Dotations aux amortissements et aux provisions - Charges exceptionnelles|3|68|687|6870|68700|687000|0|600000|0|687000|PARENT|68|0|0|0|68|68
+691|Participation des salariés aux résultats|3|69|691|6910|69100|691000|0|600000|0|690000|ENFANT|69|0|0|0|69|69
+695|Impôts sur les bénéfices|3|69|695|6950|69500|695000|0|600000|0|695000|PARENT|69|0|0|0|69|69
+696|Suppléments d'impôt sur les sociétés liés aux distributions|3|69|696|6960|69600|696000|0|600000|0|695000|ENFANT|69|0|0|0|69|69
+697|Imposition forfaitaire annuelle des sociétés|3|69|697|6970|69700|697000|0|600000|0|695000|ENFANT|69|0|0|0|69|69
+698|Intégration fiscale|3|69|698|6980|69800|698000|0|600000|0|695000|PARENT|69|0|0|0|69|69
+699|Produits - Reports en arrière des déficits|3|69|699|6990|69900|699000|0|600000|0|695000|ENFANT|69|0|0|0|69|69
+701|Ventes de produits finis|3|70|701|7010|70100|701000|0|600000|700000|0|PARENT|70|0|0|0|70|70
+702|Ventes de produits intermédiaires|3|70|702|7020|70200|702000|0|600000|702000|0|ENFANT|70|0|0|0|70|70
+703|Ventes de produits résiduels|3|70|703|7030|70300|703000|0|600000|703000|0|ENFANT|70|0|0|0|70|70
+704|Travaux|3|70|704|7040|70400|704000|0|600000|704000|0|PARENT|70|0|0|0|70|70
+705|Etudes|3|70|705|7050|70500|705000|0|600000|705000|0|ENFANT|70|0|0|0|70|70
+706|Prestations de services|3|70|706|7060|70600|706000|0|600000|706000|0|ENFANT|70|0|0|0|70|70
+707|Ventes de marchandises|3|70|707|7070|70700|707000|0|600000|707000|0|PARENT|70|0|0|0|70|70
+708|Produits des activités annexes|3|70|708|7080|70800|708000|0|600000|708000|0|PARENT|70|0|0|0|70|70
+709|Rabais, remises et ristournes accordés par l'entreprise|3|70|709|7090|70900|709000|0|600000|709000|0|PARENT|70|0|0|0|70|70
+713|Variation des stocks (en-cours de production, produits)|3|71|713|7130|71300|713000|0|600000|710000|0|PARENT|71|0|0|0|71|71
+721|Immobilisations incorporelles|3|72|721|7210|72100|721000|0|600000|720000|0|ENFANT|72|0|0|0|72|72
+722|Immobilisations corporelles|3|72|722|7220|72200|722000|0|600000|720000|0|ENFANT|72|0|0|0|72|72
+751|Redevances pour concessions, brevets, licences, marques, procédés, logiciels, droits et valeurs similaires|3|75|751|7510|75100|751000|0|600000|750000|0|PARENT|75|0|0|0|75|75
+752|Revenus des immeubles non affectés à des activités professionnelles|3|75|752|7520|75200|752000|0|600000|750000|0|ENFANT|75|0|0|0|75|75
+753|Jetons de présence et rémunérations d'administrateurs, gérants,...|3|75|753|7530|75300|753000|0|600000|750000|0|ENFANT|75|0|0|0|75|75
+754|Ristournes perçues des coopératives (provenant des excédents)|3|75|754|7540|75400|754000|0|600000|750000|0|ENFANT|75|0|0|0|75|75
+755|Quotes-parts de résultat sur opérations faites en commun|3|75|755|7550|75500|755000|0|600000|755000|0|PARENT|75|0|0|0|75|75
+758|Produits divers de gestion courante|3|75|758|7580|75800|758000|0|600000|756000|0|ENFANT|75|0|0|0|75|75
+761|Produits de participations|3|76|761|7610|76100|761000|0|600000|760000|0|PARENT|76|0|0|0|76|76
+762|Produits des autres immobilisations financières|3|76|762|7620|76200|762000|0|600000|762000|0|PARENT|76|0|0|0|76|76
+763|Revenus des autres créances|3|76|763|7630|76300|763000|0|600000|763000|0|PARENT|76|0|0|0|76|76
+764|Revenus des valeurs mobilières de placement|3|76|764|7640|76400|764000|0|600000|763000|0|ENFANT|76|0|0|0|76|76
+765|Escomptes obtenus|3|76|765|7650|76500|765000|0|600000|763000|0|ENFANT|76|0|0|0|76|76
+766|Gains de change|3|76|766|7660|76600|766000|0|600000|766000|0|ENFANT|76|0|0|0|76|76
+767|Produits nets sur cessions de valeurs mobilières de placement|3|76|767|7670|76700|767000|0|600000|767000|0|ENFANT|76|0|0|0|76|76
+768|Autres produits financiers|3|76|768|7680|76800|768000|0|600000|768000|0|ENFANT|76|0|0|0|76|76
+771|Produits exceptionnels sur opérations de gestion|3|77|771|7710|77100|771000|0|600000|0|770000|PARENT|77|0|0|0|77|77
+772|(Compte à la disposition des entités pour enregistrer, en cours d'exercice, les produits sur exercices antérieurs)|3|77|772|7720|77200|772000|0|600000|0|770000|ENFANT|77|0|0|0|77|77
+775|Produits des cessions d'éléments d'actif|3|77|775|7750|77500|775000|0|600000|0|775000|PARENT|77|0|0|0|77|77
+777|Quote-part des subventions d'investissement virée au résultat de l'exercice|3|77|777|7770|77700|777000|0|600000|0|775000|ENFANT|77|0|0|0|77|77
+778|Autres produits exceptionnels|3|77|778|7780|77800|778000|0|600000|0|775000|PARENT|77|0|0|0|77|77
+781|Reprises sur amortissements et provisions (à inscrire dans les produits d'exploitation)|3|78|781|7810|78100|781000|0|600000|780000|0|PARENT|78|0|0|0|78|78
+786|Reprises sur provisions pour risques (à inscrire dans les produits financiers)|3|78|786|7860|78600|786000|0|600000|786000|0|PARENT|78|0|0|0|78|78
+787|Reprises sur provisions (à inscrire dans les produits exceptionnels)|3|78|787|7870|78700|787000|0|600000|0|787000|PARENT|78|0|0|0|78|78
+791|Transferts de charges d'exploitation|3|79|791|7910|79100|791000|0|600000|790000|790000|ENFANT|79|0|0|0|79|79
+796|Transferts de charges financières|3|79|796|7960|79600|796000|0|600000|796000|0|ENFANT|79|0|0|0|79|79
+797|Transferts de charges exceptionnelles|3|79|797|7970|79700|797000|0|600000|0|797000|ENFANT|79|0|0|0|79|79
+801|Engagements donnés par l'entité|3|80|801|8010|80100|801000|0|0|0|0|PARENT|80|0|0|0|80|80
+802|Engagements recus par l'entité|3|80|802|8020|80200|802000|0|0|0|0|PARENT|80|0|0|0|80|80
+809|Contrepartie des engagements|3|80|809|8090|80900|809000|0|0|0|0|PARENT|80|0|0|0|80|80
+1011|Capital souscrit - non appelé|4|10|101|1011|10110|101100|0|100000|0|0|ENFANT|10|101|0|0|101|10101
+1012|Capital souscrit - appelé, non versé|4|10|101|1012|10120|101200|0|100000|0|0|ENFANT|10|101|0|0|101|10101
+1013|Capital souscrit - appelé, versé|4|10|101|1013|10130|101300|0|100000|0|0|PARENT|10|101|0|0|101|10101
+1018|Capital souscrit soumis à des réglementations particulières|4|10|101|1018|10180|101800|0|100000|0|0|ENFANT|10|101|0|0|101|10101
+1041|Primes d'émission|4|10|104|1041|10410|104100|0|104000|0|0|ENFANT|10|104|0|0|104|10104
+1042|Primes de fusion|4|10|104|1042|10420|104200|0|104000|0|0|ENFANT|10|104|0|0|104|10104
+1043|Primes d'apport|4|10|104|1043|10430|104300|0|104000|0|0|ENFANT|10|104|0|0|104|10104
+1044|Primes de conversion d'obligations en actions|4|10|104|1044|10440|104400|0|104000|0|0|ENFANT|10|104|0|0|104|10104
+1045|Bons de souscription d'actions|4|10|104|1045|10450|104500|0|104000|0|0|ENFANT|10|104|0|0|104|10104
+1051|Réserve spéciale de réévaluation|4|10|105|1051|10510|105100|0|105000|0|0|ENFANT|10|105|0|0|105|10105
+1052|Ecart de réévaluation libre|4|10|105|1052|10520|105200|0|105000|0|0|ENFANT|10|105|0|0|105|10105
+1053|Réserve de réévaluation|4|10|105|1053|10530|105300|0|105000|0|0|ENFANT|10|105|0|0|105|10105
+1055|Ecarts de réévaluation (autres opérations légales)|4|10|105|1055|10550|105500|0|105000|0|0|ENFANT|10|105|0|0|105|10105
+1057|Autres écarts de réévaluation en France|4|10|105|1057|10570|105700|0|105000|0|0|ENFANT|10|105|0|0|105|10105
+1058|Autres écarts de réévaluation à l'étranger|4|10|105|1058|10580|105800|0|105000|0|0|ENFANT|10|105|0|0|105|10105
+1061|Réserve légale|4|10|106|1061|10610|106100|0|106000|0|0|PARENT|10|106|0|0|106|10106
+1062|Réserves indisponibles|4|10|106|1062|10620|106200|0|106200|0|0|ENFANT|10|106|0|0|106|10106
+1063|Réserves statutaires ou contractuelles|4|10|106|1063|10630|106300|0|106300|0|0|ENFANT|10|106|0|0|106|10106
+1064|Réserves réglementées|4|10|106|1064|10640|106400|0|212800|0|0|PARENT|10|106|0|0|106|10106
+1068|Autres réserves|4|10|106|1068|10680|106800|0|106800|0|0|PARENT|10|106|0|0|106|10106
+1311|Etat|4|13|131|1311|13110|131100|0|130000|0|0|ENFANT|13|131|0|0|131|13131
+1312|Régions|4|13|131|1312|13120|131200|0|130000|0|0|ENFANT|13|131|0|0|131|13131
+1313|Départements|4|13|131|1313|13130|131300|0|130000|0|0|ENFANT|13|131|0|0|131|13131
+1314|Communes|4|13|131|1314|13140|131400|0|130000|0|0|ENFANT|13|131|0|0|131|13131
+1315|Collectivités publiques|4|13|131|1315|13150|131500|0|130000|0|0|ENFANT|13|131|0|0|131|13131
+1316|Entreprises publiques|4|13|131|1316|13160|131600|0|130000|0|0|ENFANT|13|131|0|0|131|13131
+1317|Entreprises et organismes privés|4|13|131|1317|13170|131700|0|130000|0|0|ENFANT|13|131|0|0|131|13131
+1318|Autres|4|13|131|1318|13180|131800|0|130000|0|0|ENFANT|13|131|0|0|131|13131
+1391|Subventions d'équipement|4|13|139|1391|13910|139100|0|130000|0|0|PARENT|13|139|0|0|139|13139
+1398|Autres subventions d'investissement (même ventilation que celle du compte 1391)|4|13|139|1398|13980|139800|0|130000|0|0|ENFANT|13|139|0|0|139|13139
+1423|Provisions pour reconstitution des gisements miniers et pétroliers|4|14|142|1423|14230|142300|0|140000|0|0|ENFANT|14|142|0|0|142|14142
+1424|Provisions pour investissement (participation des salariés)|4|14|142|1424|14240|142400|0|140000|0|0|ENFANT|14|142|0|0|142|14142
+1431|Hausse des prix|4|14|143|1431|14310|143100|0|140000|0|0|ENFANT|14|143|0|0|143|14143
+1432|Fluctuation des cours|4|14|143|1432|14320|143200|0|140000|0|0|ENFANT|14|143|0|0|143|14143
+1511|Provisions pour litiges|4|15|151|1511|15110|151100|0|150000|0|0|ENFANT|15|151|0|0|151|15151
+1512|Provisions pour garanties données aux clients|4|15|151|1512|15120|151200|0|150000|0|0|ENFANT|15|151|0|0|151|15151
+1513|Provisions pour pertes sur marchés à terme|4|15|151|1513|15130|151300|0|150000|0|0|ENFANT|15|151|0|0|151|15151
+1514|Provisions pour amendes et pénalités|4|15|151|1514|15140|151400|0|150000|0|0|ENFANT|15|151|0|0|151|15151
+1515|Provisions pour pertes de change|4|15|151|1515|15150|151500|0|150000|0|0|ENFANT|15|151|0|0|151|15151
+1516|Provisions pour pertes sur contrats|4|15|151|1516|15160|151600|0|150000|0|0|ENFANT|15|151|0|0|151|15151
+1518|Autres provisions pour risques|4|15|151|1518|15180|151800|0|150000|0|0|ENFANT|15|151|0|0|151|15151
+1572|Provisions pour gros entretien ou grandes révisions|4|15|157|1572|15720|157200|0|153000|0|0|ENFANT|15|157|0|0|157|15157
+1581|Provisions pour remises en état|4|15|158|1581|15810|158100|0|153000|0|0|ENFANT|15|158|0|0|158|15158
+1651|Dépôts|4|16|165|1651|16510|165100|0|165000|0|0|ENFANT|16|165|0|0|165|16165
+1655|Cautionnements|4|16|165|1655|16550|165500|0|165000|0|0|ENFANT|16|165|0|0|165|16165
+1661|Comptes bloqués|4|16|166|1661|16610|166100|0|166000|0|0|ENFANT|16|166|0|0|166|16166
+1662|Fonds de participation|4|16|166|1662|16620|166200|0|166000|0|0|ENFANT|16|166|0|0|166|16166
+1671|Emissions de titres participatifs|4|16|167|1671|16710|167100|0|167000|0|0|ENFANT|16|167|0|0|167|16167
+1674|Avances conditionnées de l'Etat|4|16|167|1674|16740|167400|0|167400|0|0|ENFANT|16|167|0|0|167|16167
+1675|Emprunts participatifs|4|16|167|1675|16750|167500|0|167500|0|0|ENFANT|16|167|0|0|167|16167
+1681|Autres emprunts|4|16|168|1681|16810|168100|0|167500|0|0|ENFANT|16|168|0|0|168|16168
+1685|Rentes viagères capitalisées|4|16|168|1685|16850|168500|0|167500|0|0|ENFANT|16|168|0|0|168|16168
+1687|Autres dettes|4|16|168|1687|16870|168700|0|167500|0|0|ENFANT|16|168|0|0|168|16168
+1688|Intérêts courus|4|16|168|1688|16880|168800|0|168800|0|0|PARENT|16|168|0|0|168|16168
+1781|Principal|4|17|178|1781|17810|178100|0|170000|0|0|ENFANT|17|178|0|0|178|17178
+1788|Intérêts courus|4|17|178|1788|17880|178800|0|170000|0|0|ENFANT|17|178|0|0|178|17178
+2011|Frais de constitution|4|20|201|2011|20110|201100|200000|0|0|0|ENFANT|20|201|0|0|201|20201
+2012|Frais de premier établissement|4|20|201|2012|20120|201200|200000|0|0|0|PARENT|20|201|0|0|201|20201
+2013|Frais d'augmentation de capital et d'opérations diverses (fusions, scissions, transformations)|4|20|201|2013|20130|201300|200000|0|0|0|ENFANT|20|201|0|0|201|20201
+2111|Terrains nus|4|21|211|2111|21110|211100|210000|0|0|0|ENFANT|21|211|0|0|211|21211
+2112|Terrains aménagés|4|21|211|2112|21120|211200|210000|0|0|0|ENFANT|21|211|0|0|211|21211
+2113|Sous-sols et sur-sols|4|21|211|2113|21130|211300|210000|0|0|0|ENFANT|21|211|0|0|211|21211
+2114|Terrains de gisement|4|21|211|2114|21140|211400|210000|0|0|0|PARENT|21|211|0|0|211|21211
+2115|Terrains bâtis|4|21|211|2115|21150|211500|210000|0|0|0|PARENT|21|211|0|0|211|21211
+2116|Compte d'ordre sur immobilisations (art. 6 du décret n° 78-737 du 11 juillet 1978)|4|21|211|2116|21160|211600|210000|0|0|0|ENFANT|21|211|0|0|211|21211
+2131|Bâtiments|4|21|213|2131|21310|213100|213000|0|0|0|PARENT|21|213|0|0|213|21213
+2135|Installations générales - agencements - aménagements des constructions (même ventilation que celle du compte 2131)|4|21|213|2135|21350|213500|213000|0|0|0|ENFANT|21|213|0|0|213|21213
+2138|Ouvrages d'infrastructure|4|21|213|2138|21380|213800|213000|0|0|0|PARENT|21|213|0|0|213|21213
+2151|Installations complexes spécialisées|4|21|215|2151|21510|215100|215000|0|0|0|PARENT|21|215|0|0|215|21215
+2153|Installations à caractère spécifique|4|21|215|2153|21530|215300|215000|0|0|0|PARENT|21|215|0|0|215|21215
+2154|Matériels industriels|4|21|215|2154|21540|215400|215000|0|0|0|ENFANT|21|215|0|0|215|21215
+2155|Outillage industriel|4|21|215|2155|21550|215500|215000|0|0|0|ENFANT|21|215|0|0|215|21215
+2157|Agencements et aménagements des matériels et outillage industriels|4|21|215|2157|21570|215700|215000|0|0|0|ENFANT|21|215|0|0|215|21215
+2181|Installations générales, agencements, aménagements divers|4|21|218|2181|21810|218100|218000|0|0|0|ENFANT|21|218|0|0|218|21218
+2182|Matériel de transport|4|21|218|2182|21820|218200|218000|0|0|0|ENFANT|21|218|0|0|218|21218
+2183|Matériel de bureau et matériel informatique|4|21|218|2183|21830|218300|218000|0|0|0|ENFANT|21|218|0|0|218|21218
+2184|Mobilier|4|21|218|2184|21840|218400|218000|0|0|0|ENFANT|21|218|0|0|218|21218
+2185|Cheptel|4|21|218|2185|21850|218500|218000|0|0|0|ENFANT|21|218|0|0|218|21218
+2186|Emballages récupérables|4|21|218|2186|21860|218600|218000|0|0|0|ENFANT|21|218|0|0|218|21218
+2312|Terrains|4|23|231|2312|23120|231200|230000|0|0|0|ENFANT|23|231|0|0|231|23231
+2313|Constructions|4|23|231|2313|23130|231300|230000|0|0|0|ENFANT|23|231|0|0|231|23231
+2315|Installations techniques, matériel et outillage industriels|4|23|231|2315|23150|231500|230000|0|0|0|ENFANT|23|231|0|0|231|23231
+2318|Autres immobilisations corporelles|4|23|231|2318|23180|231800|230000|0|0|0|ENFANT|23|231|0|0|231|23231
+2382|Terrains|4|23|238|2382|23820|238200|238000|0|0|0|ENFANT|23|238|0|0|238|23238
+2383|Constructions|4|23|238|2383|23830|238300|238000|0|0|0|ENFANT|23|238|0|0|238|23238
+2385|Installations techniques, matériel et outillage industriels|4|23|238|2385|23850|238500|238000|0|0|0|ENFANT|23|238|0|0|238|23238
+2388|Autres immobilisations corporelles|4|23|238|2388|23880|238800|238000|0|0|0|ENFANT|23|238|0|0|238|23238
+2611|Actions|4|26|261|2611|26110|261100|250000|0|0|0|ENFANT|26|261|0|0|261|26261
+2618|Autres titres|4|26|261|2618|26180|261800|250000|0|0|0|ENFANT|26|261|0|0|261|26261
+2671|Créances rattachées à des participations (groupe)|4|26|267|2671|26710|267100|267000|0|0|0|ENFANT|26|267|0|0|267|26267
+2674|Créances rattachées à des participations (hors groupe)|4|26|267|2674|26740|267400|267000|0|0|0|ENFANT|26|267|0|0|267|26267
+2675|Versements représentatifs d'apports non capitalisés (appel de fonds)|4|26|267|2675|26750|267500|267000|0|0|0|ENFANT|26|267|0|0|267|26267
+2676|Avances consolidables|4|26|267|2676|26760|267600|267000|0|0|0|ENFANT|26|267|0|0|267|26267
+2677|Autres créances rattachées à des participations|4|26|267|2677|26770|267700|267000|0|0|0|ENFANT|26|267|0|0|267|26267
+2678|Intérêts courus|4|26|267|2678|26780|267800|267000|0|0|0|ENFANT|26|267|0|0|267|26267
+2681|Principal|4|26|268|2681|26810|268100|267000|0|0|0|ENFANT|26|268|0|0|268|26268
+2688|Intérêts courus|4|26|268|2688|26880|268800|267000|0|0|0|ENFANT|26|268|0|0|268|26268
+2711|Actions|4|27|271|2711|27110|271100|270000|0|0|0|ENFANT|27|271|0|0|271|27271
+2718|Autres titres|4|27|271|2718|27180|271800|270000|0|0|0|ENFANT|27|271|0|0|271|27271
+2721|Obligations|4|27|272|2721|27210|272100|270000|0|0|0|ENFANT|27|272|0|0|272|27272
+2722|Bons|4|27|272|2722|27220|272200|270000|0|0|0|ENFANT|27|272|0|0|272|27272
+2741|Prêts participatifs|4|27|274|2741|27410|274100|274000|0|0|0|ENFANT|27|274|0|0|274|27274
+2742|Prêts aux associés|4|27|274|2742|27420|274200|274000|0|0|0|ENFANT|27|274|0|0|274|27274
+2743|Prêts au personnel|4|27|274|2743|27430|274300|274000|0|0|0|ENFANT|27|274|0|0|274|27274
+2748|Autres prêts|4|27|274|2748|27480|274800|274000|0|0|0|ENFANT|27|274|0|0|274|27274
+2751|Dépôts|4|27|275|2751|27510|275100|275000|0|0|0|ENFANT|27|275|0|0|275|27275
+2755|Cautionnements|4|27|275|2755|27550|275500|275000|0|0|0|ENFANT|27|275|0|0|275|27275
+2761|Créances diverses|4|27|276|2761|27610|276100|275000|0|0|0|ENFANT|27|276|0|0|276|27276
+2768|Intérêts courus|4|27|276|2768|27680|276800|276800|0|0|0|PARENT|27|276|0|0|276|27276
+2771|Actions propres ou parts propres|4|27|277|2771|27710|277100|276850|0|0|0|ENFANT|27|277|0|0|277|27277
+2772|Actions propres ou parts propres en voie d’annulation|4|27|277|2772|27720|277200|276850|0|0|0|ENFANT|27|277|0|0|277|27277
+2801|Frais d'établissement (même ventilation que celle du compte 201)|4|28|280|2801|28010|280100|280000|0|0|0|ENFANT|28|280|0|0|280|28280
+2803|Frais de recherche et de développement|4|28|280|2803|28030|280300|280300|0|0|0|ENFANT|28|280|0|0|280|28280
+2805|Concessions et droits similaires, brevets, licences, logiciels, droits et valeurs similaires|4|28|280|2805|28050|280500|280500|0|0|0|ENFANT|28|280|0|0|280|28280
+2807|Fonds commercial|4|28|280|2807|28070|280700|280700|0|0|0|ENFANT|28|280|0|0|280|28280
+2808|Autres immobilisations incorporelles|4|28|280|2808|28080|280800|280800|0|0|0|ENFANT|28|280|0|0|280|28280
+2811|Terrains de gisement|4|28|281|2811|28110|281100|281000|0|0|0|ENFANT|28|281|0|0|281|28281
+2812|Agencements, aménagements de terrains (même ventilation que celle du compte 212)|4|28|281|2812|28120|281200|281000|0|0|0|ENFANT|28|281|0|0|281|28281
+2813|Constructions (même ventilation que celle du compte 213)|4|28|281|2813|28130|281300|281300|0|0|0|ENFANT|28|281|0|0|281|28281
+2814|Constructions sur sol d'autrui (même ventilation que celle du compte 214)|4|28|281|2814|28140|281400|281300|0|0|0|ENFANT|28|281|0|0|281|28281
+2815|Installations, matériel et outillage industriels (même ventilation que celle du compte 215)|4|28|281|2815|28150|281500|281500|0|0|0|ENFANT|28|281|0|0|281|28281
+2818|Autres immobilisations corporelles (même ventilation que celle du compte 218)|4|28|281|2818|28180|281800|281800|0|0|0|ENFANT|28|281|0|0|281|28281
+2905|Marques, procédés, droits et valeurs similaires|4|29|290|2905|29050|290500|290000|0|0|0|ENFANT|29|290|0|0|290|29290
+2906|Droit au bail|4|29|290|2906|29060|290600|290600|0|0|0|ENFANT|29|290|0|0|290|29290
+2907|Fonds commercial|4|29|290|2907|29070|290700|290600|0|0|0|ENFANT|29|290|0|0|290|29290
+2908|Autres immobilisations incorporelles|4|29|290|2908|29080|290800|290800|0|0|0|ENFANT|29|290|0|0|290|29290
+2911|Terrains (autres que terrains de gisement)|4|29|291|2911|29110|291100|291000|0|0|0|ENFANT|29|291|0|0|291|29291
+2931|Immobilisations corporelles en cours|4|29|293|2931|29310|293100|293000|0|0|0|ENFANT|29|293|0|0|293|29293
+2932|Immobilisations incorporelles en cours|4|29|293|2932|29320|293200|293200|0|0|0|ENFANT|29|293|0|0|293|29293
+2961|Titres de participation|4|29|296|2961|29610|296100|296000|0|0|0|ENFANT|29|296|0|0|296|29296
+2966|Autres formes de participation|4|29|296|2966|29660|296600|296300|0|0|0|ENFANT|29|296|0|0|296|29296
+2967|Créances rattachées à des participations (même ventilation que celle du compte 267)|4|29|296|2967|29670|296700|296700|0|0|0|ENFANT|29|296|0|0|296|29296
+2968|Créances rattachées à des sociétés en participation (même ventilation que celle du compte 268)|4|29|296|2968|29680|296800|296700|0|0|0|ENFANT|29|296|0|0|296|29296
+2971|Titres immobilisés autres que les titres immobilisés de l'activité de portefeuille - droit de propriété (même ventilation que celle du compte 271)|4|29|297|2971|29710|297100|297000|0|0|0|ENFANT|29|297|0|0|297|29297
+2972|Titres immobilisés - droit de créance (même ventilation que celle du compte 272)|4|29|297|2972|29720|297200|297000|0|0|0|ENFANT|29|297|0|0|297|29297
+2973|Titres immobilisés de l'activité de portefeuille|4|29|297|2973|29730|297300|297000|0|0|0|ENFANT|29|297|0|0|297|29297
+2974|Prêts (même ventilation que celle du compte 274)|4|29|297|2974|29740|297400|297400|0|0|0|ENFANT|29|297|0|0|297|29297
+2975|Dépôts et cautionnements versés (même ventilation que celle du compte 275)|4|29|297|2975|29750|297500|297500|0|0|0|ENFANT|29|297|0|0|297|29297
+2976|Autres créances immobilisées (même ventilation que celle du compte 276)|4|29|297|2976|29760|297600|297500|0|0|0|ENFANT|29|297|0|0|297|29297
+3211|Matières (ou groupe) C|4|32|321|3211|32110|321100|300000|0|0|0|ENFANT|32|321|0|0|321|32321
+3212|Matières (ou groupe) D|4|32|321|3212|32120|321200|300000|0|0|0|ENFANT|32|321|0|0|321|32321
+3221|Combustibles|4|32|322|3221|32210|322100|300000|0|0|0|ENFANT|32|322|0|0|322|32322
+3222|Produits d'entretien|4|32|322|3222|32220|322200|300000|0|0|0|ENFANT|32|322|0|0|322|32322
+3223|Fournitures d'atelier et d'usine|4|32|322|3223|32230|322300|300000|0|0|0|ENFANT|32|322|0|0|322|32322
+3224|Fournitures de magasin|4|32|322|3224|32240|322400|300000|0|0|0|ENFANT|32|322|0|0|322|32322
+3225|Fournitures de bureau|4|32|322|3225|32250|322500|300000|0|0|0|ENFANT|32|322|0|0|322|32322
+3261|Emballages perdus|4|32|326|3261|32610|326100|300000|0|0|0|ENFANT|32|326|0|0|326|32326
+3265|Emballages récupérables non identifiables|4|32|326|3265|32650|326500|300000|0|0|0|ENFANT|32|326|0|0|326|32326
+3267|Emballages à usage mixte|4|32|326|3267|32670|326700|300000|0|0|0|ENFANT|32|326|0|0|326|32326
+3311|Produits en cours P 1|4|33|331|3311|33110|331100|330000|0|0|0|ENFANT|33|331|0|0|331|33331
+3312|Produits en cours P 2|4|33|331|3312|33120|331200|330000|0|0|0|ENFANT|33|331|0|0|331|33331
+3351|Travaux en cours T 1|4|33|335|3351|33510|335100|330000|0|0|0|ENFANT|33|335|0|0|335|33335
+3352|Travaux en cours T 2|4|33|335|3352|33520|335200|330000|0|0|0|ENFANT|33|335|0|0|335|33335
+3411|Etudes en cours E 1|4|34|341|3411|34110|341100|340000|0|0|0|ENFANT|34|341|0|0|341|34341
+3412|Etudes en cours E 2|4|34|341|3412|34120|341200|340000|0|0|0|ENFANT|34|341|0|0|341|34341
+3451|Prestations de services S 1|4|34|345|3451|34510|345100|340000|0|0|0|ENFANT|34|345|0|0|345|34345
+3452|Prestations de services S 2|4|34|345|3452|34520|345200|340000|0|0|0|ENFANT|34|345|0|0|345|34345
+3511|Produits intermédiaires (ou groupe) A|4|35|351|3511|35110|351100|350000|0|0|0|ENFANT|35|351|0|0|351|35351
+3512|Produits intermédiaires (ou groupe) B|4|35|351|3512|35120|351200|350000|0|0|0|ENFANT|35|351|0|0|351|35351
+3551|Produits finis (ou groupe) A|4|35|355|3551|35510|355100|350000|0|0|0|ENFANT|35|355|0|0|355|35355
+3552|Produits finis (ou groupe) B|4|35|355|3552|35520|355200|350000|0|0|0|ENFANT|35|355|0|0|355|35355
+3581|Déchets|4|35|358|3581|35810|358100|350000|0|0|0|ENFANT|35|358|0|0|358|35358
+3585|Rebuts|4|35|358|3585|35850|358500|350000|0|0|0|ENFANT|35|358|0|0|358|35358
+3586|Matières de récupération|4|35|358|3586|35860|358600|350000|0|0|0|ENFANT|35|358|0|0|358|35358
+3911|Matières (ou groupe) A|4|39|391|3911|39110|391100|390000|0|0|0|ENFANT|39|391|0|0|391|39391
+3912|Matières (ou groupe) B|4|39|391|3912|39120|391200|390000|0|0|0|ENFANT|39|391|0|0|391|39391
+3917|Fournitures A, B, C,|4|39|391|3917|39170|391700|390000|0|0|0|ENFANT|39|391|0|0|391|39391
+3921|Matières consommables (même ventilation que celle du compte 321)|4|39|392|3921|39210|392100|390000|0|0|0|ENFANT|39|392|0|0|392|39392
+3922|Fournitures consommables (même ventilation que celle du compte 322)|4|39|392|3922|39220|392200|390000|0|0|0|ENFANT|39|392|0|0|392|39392
+3926|Emballages (même ventilation que celle du compte 326)|4|39|392|3926|39260|392600|390000|0|0|0|ENFANT|39|392|0|0|392|39392
+3931|Produits en cours (même ventilation que celle du compte 331)|4|39|393|3931|39310|393100|393000|0|0|0|ENFANT|39|393|0|0|393|39393
+3935|Travaux en cours (même ventilation que celle du compte 335)|4|39|393|3935|39350|393500|393000|0|0|0|ENFANT|39|393|0|0|393|39393
+3941|Etudes en cours (même ventilation que celle du compte 341)|4|39|394|3941|39410|394100|394000|0|0|0|ENFANT|39|394|0|0|394|39394
+3945|Prestations de services en cours (même ventilation que celle du compte 345)|4|39|394|3945|39450|394500|394000|0|0|0|ENFANT|39|394|0|0|394|39394
+3951|Produits intermédiaires (même ventilation que celle du compte 351)|4|39|395|3951|39510|395100|395000|0|0|0|ENFANT|39|395|0|0|395|39395
+3955|Produits finis (même ventilation que celle du compte 355)|4|39|395|3955|39550|395500|395000|0|0|0|ENFANT|39|395|0|0|395|39395
+3971|Marchandise (ou groupe) A|4|39|397|3971|39710|397100|397000|0|0|0|ENFANT|39|397|0|0|397|39397
+3972|Marchandise (ou groupe) B|4|39|397|3972|39720|397200|397000|0|0|0|ENFANT|39|397|0|0|397|39397
+4011|Fournisseurs - Achats de biens et prestations de services|4|40|401|4011|40110|401100|400000|400000|0|0|ENFANT|40|401|0|0|401|40401
+4017|Fournisseurs - Retenues de garantie|4|40|401|4017|40170|401700|400000|400000|0|0|ENFANT|40|401|0|0|401|40401
+4041|Fournisseurs - Achats d'immobilisations|4|40|404|4041|40410|404100|400000|404000|0|0|ENFANT|40|404|0|0|404|40404
+4047|Fournisseurs d'immobilisations - Retenues de garantie|4|40|404|4047|40470|404700|400000|404000|0|0|ENFANT|40|404|0|0|404|40404
+4081|Fournisseurs|4|40|408|4081|40810|408100|400000|408000|0|0|ENFANT|40|408|0|0|408|40408
+4084|Fournisseurs d'immobilisations|4|40|408|4084|40840|408400|400000|408400|0|0|ENFANT|40|408|0|0|408|40408
+4088|Fournisseurs - Intérêts courus|4|40|408|4088|40880|408800|400000|408800|0|0|ENFANT|40|408|0|0|408|40408
+4091|Fournisseurs - Avances et acomptes versés sur commandes|4|40|409|4091|40910|409100|409000|0|0|0|ENFANT|40|409|0|0|409|40409
+4096|Fournisseurs - Créances pour emballages et matériel à rendre|4|40|409|4096|40960|409600|409600|0|0|0|ENFANT|40|409|0|0|409|40409
+4097|Fournisseurs - Autres avoirs|4|40|409|4097|40970|409700|409600|0|0|0|PARENT|40|409|0|0|409|40409
+4098|Rabais, remises, ristournes à obtenir et autres avoirs non encore reçus|4|40|409|4098|40980|409800|409600|0|0|0|ENFANT|40|409|0|0|409|40409
+4111|Clients - Ventes de biens ou de prestations de services|4|41|411|4111|41110|411100|410000|410000|0|0|ENFANT|41|411|0|0|411|41411
+4117|Clients - Retenues de garantie|4|41|411|4117|41170|411700|410000|410000|0|0|ENFANT|41|411|0|0|411|41411
+4181|Clients - Factures à établir|4|41|418|4181|41810|418100|418000|410000|0|0|ENFANT|41|418|0|0|418|41418
+4188|Clients - Intérêts courus|4|41|418|4188|41880|418800|418000|410000|0|0|ENFANT|41|418|0|0|418|41418
+4191|Clients - Avances et acomptes reçus sur commandes|4|41|419|4191|41910|419100|0|419000|0|0|ENFANT|41|419|0|0|419|41419
+4196|Clients - Dettes sur emballages et matériels consignés|4|41|419|4196|41960|419600|0|419600|0|0|ENFANT|41|419|0|0|419|41419
+4197|Clients - Autres avoirs|4|41|419|4197|41970|419700|0|419600|0|0|ENFANT|41|419|0|0|419|41419
+4198|Rabais, remises, ristournes à accorder et autres avoirs à établir|4|41|419|4198|41980|419800|0|419600|0|0|ENFANT|41|419|0|0|419|41419
+4246|Réserve spéciale (art. L. 442-2 du code du travail)|4|42|424|4246|42460|424600|420000|420000|0|0|ENFANT|42|424|0|0|424|42424
+4248|Comptes courants|4|42|424|4248|42480|424800|420000|420000|0|0|ENFANT|42|424|0|0|424|42424
+4282|Dettes provisionnées pour congés à payer|4|42|428|4282|42820|428200|0|426000|0|0|ENFANT|42|428|0|0|428|42428
+4284|Dettes provisionnées pour participation des salariés aux résultats|4|42|428|4284|42840|428400|0|426000|0|0|ENFANT|42|428|0|0|428|42428
+4286|Autres charges à payer|4|42|428|4286|42860|428600|0|426000|0|0|ENFANT|42|428|0|0|428|42428
+4287|Produits à recevoir|4|42|428|4287|42870|428700|428700|0|0|0|ENFANT|42|428|0|0|428|42428
+4382|Charges sociales sur congés à payer|4|43|438|4382|43820|438200|430000|430000|0|0|ENFANT|43|438|0|0|438|43438
+4386|Autres charges à payer|4|43|438|4386|43860|438600|430000|430000|0|0|ENFANT|43|438|0|0|438|43438
+4387|Produits à recevoir|4|43|438|4387|43870|438700|430000|430000|0|0|ENFANT|43|438|0|0|438|43438
+4411|Subventions d'investissement|4|44|441|4411|44110|441100|440000|440000|0|0|ENFANT|44|441|0|0|441|44441
+4417|Subventions d'exploitation|4|44|441|4417|44170|441700|440000|440000|0|0|ENFANT|44|441|0|0|441|44441
+4418|Subventions d'équilibre|4|44|441|4418|44180|441800|440000|440000|0|0|ENFANT|44|441|0|0|441|44441
+4419|Avances sur subventions|4|44|441|4419|44190|441900|440000|440000|0|0|ENFANT|44|441|0|0|441|44441
+4424|Obligataires|4|44|442|4424|44240|442400|440000|440000|0|0|ENFANT|44|442|0|0|442|44442
+4425|Associés|4|44|442|4425|44250|442500|440000|440000|0|0|ENFANT|44|442|0|0|442|44442
+4431|Créances sur l'Etat résultant de la suppression de la règle du décalage d'un mois en matière de T.V.A.|4|44|443|4431|44310|443100|440000|440000|0|0|ENFANT|44|443|0|0|443|44443
+4438|Intérêts courus sur créances figurant au compte 4431|4|44|443|4438|44380|443800|440000|440000|0|0|ENFANT|44|443|0|0|443|44443
+4452|T.V.A. due intracommunautaire|4|44|445|4452|44520|445200|440000|440000|0|0|ENFANT|44|445|0|0|445|44445
+4455|Taxes sur le chiffre d'affaires à décaisser|4|44|445|4455|44550|445500|440000|440000|0|0|PARENT|44|445|0|0|445|44445
+4456|Taxes sur le chiffre d'affaires déductibles|4|44|445|4456|44560|445600|440000|440000|0|0|PARENT|44|445|0|0|445|44445
+4457|Taxes sur le chiffre d'affaires collectées par l'entreprise|4|44|445|4457|44570|445700|440000|440000|0|0|PARENT|44|445|0|0|445|44445
+4458|Taxes sur le chiffre d'affaires à régulariser ou en attente|4|44|445|4458|44580|445800|440000|440000|0|0|PARENT|44|445|0|0|445|44445
+4482|Charges fiscales sur congés à payer|4|44|448|4482|44820|448200|440000|440000|0|0|ENFANT|44|448|0|0|448|44448
+4486|Charges à payer|4|44|448|4486|44860|448600|440000|440000|0|0|ENFANT|44|448|0|0|448|44448
+4487|Produits à recevoir|4|44|448|4487|44870|448700|440000|440000|0|0|ENFANT|44|448|0|0|448|44448
+4551|Principal|4|45|455|4551|45510|455100|455000|455000|0|0|ENFANT|45|455|0|0|455|45455
+4558|Intérêts courus|4|45|455|4558|45580|455800|455000|455000|0|0|ENFANT|45|455|0|0|455|45455
+4561|Associés - Comptes d'apport en société|4|45|456|4561|45610|456100|455000|455000|0|0|PARENT|45|456|0|0|456|45456
+4562|Apporteurs - Capital appelé, non versé|4|45|456|4562|45620|456200|456200|455000|0|0|PARENT|45|456|0|0|456|45456
+4563|Associés - Versements reçus sur augmentation de capital|4|45|456|4563|45630|456300|456300|455000|0|0|ENFANT|45|456|0|0|456|45456
+4564|Associés - Versements anticipés|4|45|456|4564|45640|456400|456300|455000|0|0|ENFANT|45|456|0|0|456|45456
+4566|Actionnaires défaillants|4|45|456|4566|45660|456600|456300|455000|0|0|ENFANT|45|456|0|0|456|45456
+4567|Associés - Capital à rembourser|4|45|456|4567|45670|456700|456300|455000|0|0|ENFANT|45|456|0|0|456|45456
+4581|Opérations courantes|4|45|458|4581|45810|458100|456300|455000|0|0|ENFANT|45|458|0|0|458|45458
+4588|Intérêts courus|4|45|458|4588|45880|458800|456300|455000|0|0|ENFANT|45|458|0|0|458|45458
+4686|Charges à payer|4|46|468|4686|46860|468600|0|468000|0|0|ENFANT|46|468|0|0|468|46468
+4687|Produits à recevoir|4|46|468|4687|46870|468700|468700|0|0|0|ENFANT|46|468|0|0|468|46468
+4761|Diminution des créances|4|47|476|4761|47610|476100|476000|0|0|0|ENFANT|47|476|0|0|476|47476
+4762|Augmentation des dettes|4|47|476|4762|47620|476200|476000|0|0|0|ENFANT|47|476|0|0|476|47476
+4768|Différences compensées par couverture de change|4|47|476|4768|47680|476800|476000|0|0|0|ENFANT|47|476|0|0|476|47476
+4771|Augmentation des créances|4|47|477|4771|47710|477100|0|477000|0|0|ENFANT|47|477|0|0|477|47477
+4772|Diminution des dettes|4|47|477|4772|47720|477200|0|477000|0|0|ENFANT|47|477|0|0|477|47477
+4778|Différences compensées par couverture de change|4|47|477|4778|47780|477800|0|477000|0|0|ENFANT|47|477|0|0|477|47477
+4816|Frais d'émission des emprunts|4|48|481|4816|48160|481600|480000|0|0|0|ENFANT|48|481|0|0|481|48481
+4886|Charges|4|48|488|4886|48860|488600|0|487000|0|0|ENFANT|48|488|0|0|488|48488
+4887|Produits|4|48|488|4887|48870|488700|0|487000|0|0|ENFANT|48|488|0|0|488|48488
+4951|Comptes du groupe|4|49|495|4951|49510|495100|495000|0|0|0|ENFANT|49|495|0|0|495|49495
+4955|Comptes courants des associés|4|49|495|4955|49550|495500|495000|0|0|0|ENFANT|49|495|0|0|495|49495
+4958|Opérations faites en commun et en G.I.E.|4|49|495|4958|49580|495800|495000|0|0|0|ENFANT|49|495|0|0|495|49495
+4962|Créances sur cessions d'immobilisations|4|49|496|4962|49620|496200|495000|0|0|0|ENFANT|49|496|0|0|496|49496
+4965|Créances sur cessions de valeurs mobilières de placement|4|49|496|4965|49650|496500|495000|0|0|0|ENFANT|49|496|0|0|496|49496
+4967|Autres comptes débiteurs|4|49|496|4967|49670|496700|495000|0|0|0|ENFANT|49|496|0|0|496|49496
+5031|Titres cotés|4|50|503|5031|50310|503100|500000|0|0|0|ENFANT|50|503|0|0|503|50503
+5035|Titres non cotés|4|50|503|5035|50350|503500|500000|0|0|0|ENFANT|50|503|0|0|503|50503
+5061|Titres cotés|4|50|506|5061|50610|506100|500000|0|0|0|ENFANT|50|506|0|0|506|50506
+5065|Titres non cotés|4|50|506|5065|50650|506500|500000|0|0|0|ENFANT|50|506|0|0|506|50506
+5081|Autres valeurs mobilières|4|50|508|5081|50810|508100|500000|0|0|0|ENFANT|50|508|0|0|508|50508
+5082|Bons de souscription|4|50|508|5082|50820|508200|500000|0|0|0|ENFANT|50|508|0|0|508|50508
+5088|Intérêts courus sur obligations, bons et valeurs assimilés|4|50|508|5088|50880|508800|500000|0|0|0|ENFANT|50|508|0|0|508|50508
+5111|Coupons échus à l'encaissement|4|51|511|5111|51110|511100|510000|0|0|0|ENFANT|51|511|0|0|511|51511
+5112|Chèques à encaisser|4|51|511|5112|51120|511200|510000|0|0|0|ENFANT|51|511|0|0|511|51511
+5113|Effets à l'encaissement|4|51|511|5113|51130|511300|510000|0|0|0|ENFANT|51|511|0|0|511|51511
+5114|Effets à l'escompte|4|51|511|5114|51140|511400|510000|0|0|0|ENFANT|51|511|0|0|511|51511
+5121|Comptes en monnaie nationale|4|51|512|5121|51210|512100|512000|512000|0|0|ENFANT|51|512|0|0|512|51512
+5124|Comptes en devises|4|51|512|5124|51240|512400|512000|512000|0|0|ENFANT|51|512|0|0|512|51512
+5181|Intérêts courus à payer|4|51|518|5181|51810|518100|0|518000|0|0|ENFANT|51|518|0|0|518|51518
+5188|Intérêts courus à recevoir|4|51|518|5188|51880|518800|518700|0|0|0|ENFANT|51|518|0|0|518|51518
+5191|Crédit de mobilisation de créances commerciales (CMCC)|4|51|519|5191|51910|519100|0|519000|0|0|ENFANT|51|519|0|0|519|51519
+5193|Mobilisation de créances nées à l'étranger|4|51|519|5193|51930|519300|0|519000|0|0|ENFANT|51|519|0|0|519|51519
+5198|Intérêts courus sur concours bancaires courants|4|51|519|5198|51980|519800|0|519000|0|0|ENFANT|51|519|0|0|519|51519
+5311|Caisse en monnaie nationale|4|53|531|5311|53110|531100|520000|0|0|0|ENFANT|53|531|0|0|531|53531
+5314|Caisse en devises|4|53|531|5314|53140|531400|520000|0|0|0|ENFANT|53|531|0|0|531|53531
+5903|Actions|4|59|590|5903|59030|590300|590000|0|0|0|ENFANT|59|590|0|0|590|59590
+5904|Autres titres conférant un droit de propriété|4|59|590|5904|59040|590400|590000|0|0|0|ENFANT|59|590|0|0|590|59590
+5906|Obligations|4|59|590|5906|59060|590600|590000|0|0|0|ENFANT|59|590|0|0|590|59590
+5908|Autres valeurs mobilières de placement et créances assimilées|4|59|590|5908|59080|590800|590000|0|0|0|ENFANT|59|590|0|0|590|59590
+6011|Matières (ou groupe) A|4|60|601|6011|60110|601100|0|600000|600000|0|ENFANT|60|601|0|0|601|60601
+6012|Matières (ou groupe) B|4|60|601|6012|60120|601200|0|600000|600000|0|ENFANT|60|601|0|0|601|60601
+6017|Fournitures A, B, C, ...|4|60|601|6017|60170|601700|0|600000|600000|0|ENFANT|60|601|0|0|601|60601
+6021|Matières consommables|4|60|602|6021|60210|602100|0|600000|600000|0|PARENT|60|602|0|0|602|60602
+6022|Fournitures consommables|4|60|602|6022|60220|602200|0|600000|600000|0|PARENT|60|602|0|0|602|60602
+6026|Emballages|4|60|602|6026|60260|602600|0|600000|600000|0|PARENT|60|602|0|0|602|60602
+6031|Variation des stocks de matières premières (et fournitures)|4|60|603|6031|60310|603100|0|600000|603000|0|ENFANT|60|603|0|0|603|60603
+6032|Variation des stocks des autres approvisionnements|4|60|603|6032|60320|603200|0|600000|603000|0|ENFANT|60|603|0|0|603|60603
+6037|Variation des stocks de marchandises|4|60|603|6037|60370|603700|0|600000|603700|0|ENFANT|60|603|0|0|603|60603
+6061|Fournitures non stockables (eau, énergie)|4|60|606|6061|60610|606100|0|600000|606000|0|ENFANT|60|606|0|0|606|60606
+6063|Fournitures d'entretien et de petit équipement|4|60|606|6063|60630|606300|0|600000|606000|0|ENFANT|60|606|0|0|606|60606
+6064|Fournitures administratives|4|60|606|6064|60640|606400|0|600000|606000|0|ENFANT|60|606|0|0|606|60606
+6068|Autres matières et fournitures|4|60|606|6068|60680|606800|0|600000|606000|0|ENFANT|60|606|0|0|606|60606
+6071|Marchandise (ou groupe) A|4|60|607|6071|60710|607100|0|600000|607000|0|ENFANT|60|607|0|0|607|60607
+6072|Marchandise (ou groupe) B|4|60|607|6072|60720|607200|0|600000|607000|0|ENFANT|60|607|0|0|607|60607
+6091|de matières premières (et fournitures)|4|60|609|6091|60910|609100|0|600000|609000|0|ENFANT|60|609|0|0|609|60609
+6092|d'autres approvisionnements stockés|4|60|609|6092|60920|609200|0|600000|609000|0|ENFANT|60|609|0|0|609|60609
+6094|d'études et prestations de services|4|60|609|6094|60940|609400|0|600000|609300|0|ENFANT|60|609|0|0|609|60609
+6095|de matériel, équipements et travaux|4|60|609|6095|60950|609500|0|600000|609300|0|ENFANT|60|609|0|0|609|60609
+6096|d'approvisionnements non stockés|4|60|609|6096|60960|609600|0|600000|609300|0|ENFANT|60|609|0|0|609|60609
+6097|de marchandises|4|60|609|6097|60970|609700|0|600000|609700|0|ENFANT|60|609|0|0|609|60609
+6098|Rabais, remises et ristournes non affectés|4|60|609|6098|60980|609800|0|600000|609800|0|ENFANT|60|609|0|0|609|60609
+6122|Crédit-bail mobilier|4|61|612|6122|61220|612200|0|600000|612000|612200|ENFANT|61|612|0|0|612|61612
+6125|Crédit-bail immobilier|4|61|612|6125|61250|612500|0|600000|612000|612500|ENFANT|61|612|0|0|612|61612
+6132|Locations immobilières|4|61|613|6132|61320|613200|0|600000|613000|0|ENFANT|61|613|0|0|613|61613
+6135|Locations mobilières|4|61|613|6135|61350|613500|0|600000|613000|0|ENFANT|61|613|0|0|613|61613
+6136|Malis sur emballages|4|61|613|6136|61360|613600|0|600000|613000|0|ENFANT|61|613|0|0|613|61613
+6152|Sur biens immobiliers|4|61|615|6152|61520|615200|0|600000|615000|0|ENFANT|61|615|0|0|615|61615
+6155|Sur biens mobiliers|4|61|615|6155|61550|615500|0|600000|615000|0|ENFANT|61|615|0|0|615|61615
+6156|Maintenance|4|61|615|6156|61560|615600|0|600000|615000|0|ENFANT|61|615|0|0|615|61615
+6161|Multirisques|4|61|616|6161|61610|616100|0|600000|616000|0|ENFANT|61|616|0|0|616|61616
+6162|Assurance obligatoire dommage construction|4|61|616|6162|61620|616200|0|600000|616000|0|ENFANT|61|616|0|0|616|61616
+6163|Assurance-transport|4|61|616|6163|61630|616300|0|600000|616000|0|PARENT|61|616|0|0|616|61616
+6164|Risques d'exploitation|4|61|616|6164|61640|616400|0|600000|616000|0|ENFANT|61|616|0|0|616|61616
+6165|Insolvabilité clients|4|61|616|6165|61650|616500|0|600000|616000|0|ENFANT|61|616|0|0|616|61616
+6181|Documentation générale|4|61|618|6181|61810|618100|0|600000|618000|0|ENFANT|61|618|0|0|618|61618
+6183|Documentation technique|4|61|618|6183|61830|618300|0|600000|618000|0|ENFANT|61|618|0|0|618|61618
+6185|Frais de colloques, séminaires, conférences|4|61|618|6185|61850|618500|0|600000|618000|0|ENFANT|61|618|0|0|618|61618
+6211|Personnel intérimaire|4|62|621|6211|62110|621100|0|600000|620000|0|ENFANT|62|621|0|0|621|62621
+6214|Personnel détaché ou prêté à l'entreprise|4|62|621|6214|62140|621400|0|600000|620000|0|ENFANT|62|621|0|0|621|62621
+6221|Commissions et courtages sur achats|4|62|622|6221|62210|622100|0|600000|622000|0|ENFANT|62|622|0|0|622|62622
+6222|Commissions et courtages sur ventes|4|62|622|6222|62220|622200|0|600000|622000|0|ENFANT|62|622|0|0|622|62622
+6224|Rémunérations des transitaires|4|62|622|6224|62240|622400|0|600000|622000|0|ENFANT|62|622|0|0|622|62622
+6225|Rémunérations d'affacturage|4|62|622|6225|62250|622500|0|600000|622000|0|ENFANT|62|622|0|0|622|62622
+6226|Honoraires|4|62|622|6226|62260|622600|0|600000|622000|0|ENFANT|62|622|0|0|622|62622
+6227|Frais d'actes et de contentieux|4|62|622|6227|62270|622700|0|600000|622000|0|ENFANT|62|622|0|0|622|62622
+6228|Divers|4|62|622|6228|62280|622800|0|600000|622000|0|ENFANT|62|622|0|0|622|62622
+6231|Annonces et insertions|4|62|623|6231|62310|623100|0|600000|623000|0|ENFANT|62|623|0|0|623|62623
+6232|Echantillons|4|62|623|6232|62320|623200|0|600000|623000|0|ENFANT|62|623|0|0|623|62623
+6233|Foires et expositions|4|62|623|6233|62330|623300|0|600000|623000|0|ENFANT|62|623|0|0|623|62623
+6234|Cadeaux à la clientèle|4|62|623|6234|62340|623400|0|600000|623000|0|ENFANT|62|623|0|0|623|62623
+6235|Primes|4|62|623|6235|62350|623500|0|600000|623000|0|ENFANT|62|623|0|0|623|62623
+6236|Catalogues et imprimés|4|62|623|6236|62360|623600|0|600000|623000|0|ENFANT|62|623|0|0|623|62623
+6237|Publications|4|62|623|6237|62370|623700|0|600000|623000|0|ENFANT|62|623|0|0|623|62623
+6238|Divers (pourboires, dont courant)|4|62|623|6238|62380|623800|0|600000|623000|0|ENFANT|62|623|0|0|623|62623
+6241|Transports sur achats|4|62|624|6241|62410|624100|0|600000|624000|0|ENFANT|62|624|0|0|624|62624
+6242|Transports sur ventes|4|62|624|6242|62420|624200|0|600000|624000|0|ENFANT|62|624|0|0|624|62624
+6243|Transports entre établissements ou chantiers|4|62|624|6243|62430|624300|0|600000|624000|0|ENFANT|62|624|0|0|624|62624
+6244|Transports administratifs|4|62|624|6244|62440|624400|0|600000|624000|0|ENFANT|62|624|0|0|624|62624
+6247|Transports collectifs du personnel|4|62|624|6247|62470|624700|0|600000|624000|0|ENFANT|62|624|0|0|624|62624
+6248|Divers|4|62|624|6248|62480|624800|0|600000|624000|0|ENFANT|62|624|0|0|624|62624
+6251|Voyages et déplacements|4|62|625|6251|62510|625100|0|600000|625000|0|ENFANT|62|625|0|0|625|62625
+6255|Frais de déménagement|4|62|625|6255|62550|625500|0|600000|625000|0|ENFANT|62|625|0|0|625|62625
+6256|Missions|4|62|625|6256|62560|625600|0|600000|625000|0|ENFANT|62|625|0|0|625|62625
+6257|Réceptions|4|62|625|6257|62570|625700|0|600000|625000|0|ENFANT|62|625|0|0|625|62625
+6271|Frais sur titres (achat, vente, garde)|4|62|627|6271|62710|627100|0|600000|627000|0|ENFANT|62|627|0|0|627|62627
+6272|Commissions et frais sur émission d'emprunts|4|62|627|6272|62720|627200|0|600000|627000|0|ENFANT|62|627|0|0|627|62627
+6275|Frais sur effets|4|62|627|6275|62750|627500|0|600000|627000|0|ENFANT|62|627|0|0|627|62627
+6276|Location de coffres|4|62|627|6276|62760|627600|0|600000|627000|0|ENFANT|62|627|0|0|627|62627
+6278|Autres frais et commissions sur prestations de services|4|62|627|6278|62780|627800|0|600000|627000|0|ENFANT|62|627|0|0|627|62627
+6281|Concours divers (cotisations)|4|62|628|6281|62810|628100|0|600000|628000|0|ENFANT|62|628|0|0|628|62628
+6284|Frais de recrutement de personnel|4|62|628|6284|62840|628400|0|600000|628000|0|ENFANT|62|628|0|0|628|62628
+6311|Taxe sur les salaires|4|63|631|6311|63110|631100|0|600000|630000|0|ENFANT|63|631|0|0|631|63631
+6312|Taxe d'apprentissage|4|63|631|6312|63120|631200|0|600000|630000|0|ENFANT|63|631|0|0|631|63631
+6313|Participation des employeurs à la formation professionnelle continue|4|63|631|6313|63130|631300|0|600000|630000|0|ENFANT|63|631|0|0|631|63631
+6314|Cotisation pour défaut d'investissement obligatoire dans la construction|4|63|631|6314|63140|631400|0|600000|630000|0|ENFANT|63|631|0|0|631|63631
+6318|Autres|4|63|631|6318|63180|631800|0|600000|630000|0|ENFANT|63|631|0|0|631|63631
+6331|Versement de transport|4|63|633|6331|63310|633100|0|600000|630000|0|ENFANT|63|633|0|0|633|63633
+6332|Allocations logement|4|63|633|6332|63320|633200|0|600000|630000|0|ENFANT|63|633|0|0|633|63633
+6333|Participation des employeurs à la formation professionnelle continue|4|63|633|6333|63330|633300|0|600000|630000|0|ENFANT|63|633|0|0|633|63633
+6334|Participation des employeurs à l'effort de construction|4|63|633|6334|63340|633400|0|600000|630000|0|ENFANT|63|633|0|0|633|63633
+6335|Versements libératoires ouvrant droit à l'exonération de la taxe d'apprentissage|4|63|633|6335|63350|633500|0|600000|630000|0|ENFANT|63|633|0|0|633|63633
+6338|Autres|4|63|633|6338|63380|633800|0|600000|630000|0|ENFANT|63|633|0|0|633|63633
+6351|Impôts directs (sauf impôts sur les bénéfices)|4|63|635|6351|63510|635100|0|600000|635000|0|PARENT|63|635|0|0|635|63635
+6352|Taxe sur le chiffre d'affaires non récupérables|4|63|635|6352|63520|635200|0|600000|635000|0|ENFANT|63|635|0|0|635|63635
+6353|Impôts indirects|4|63|635|6353|63530|635300|0|600000|635000|0|ENFANT|63|635|0|0|635|63635
+6354|Droits d'enregistrement et de timbre|4|63|635|6354|63540|635400|0|600000|635000|0|PARENT|63|635|0|0|635|63635
+6358|Autres droits|4|63|635|6358|63580|635800|0|600000|635000|0|ENFANT|63|635|0|0|635|63635
+6371|Contribution sociale de solidarité à la charge des sociétés|4|63|637|6371|63710|637100|0|600000|635000|0|ENFANT|63|637|0|0|637|63637
+6372|Taxes perçues par les organismes publics internationaux|4|63|637|6372|63720|637200|0|600000|635000|0|ENFANT|63|637|0|0|637|63637
+6374|Impôts et taxes exigibles à l'étranger|4|63|637|6374|63740|637400|0|600000|635000|0|ENFANT|63|637|0|0|637|63637
+6378|Taxes diverses|4|63|637|6378|63780|637800|0|600000|635000|0|ENFANT|63|637|0|0|637|63637
+6411|Salaires, appointements|4|64|641|6411|64110|641100|0|600000|640000|0|ENFANT|64|641|0|0|641|64641
+6412|Congés payés|4|64|641|6412|64120|641200|0|600000|640000|0|ENFANT|64|641|0|0|641|64641
+6413|Primes et gratifications|4|64|641|6413|64130|641300|0|600000|640000|0|ENFANT|64|641|0|0|641|64641
+6414|Indemnités et avantages divers|4|64|641|6414|64140|641400|0|600000|640000|0|ENFANT|64|641|0|0|641|64641
+6415|Supplément familial|4|64|641|6415|64150|641500|0|600000|640000|0|ENFANT|64|641|0|0|641|64641
+6451|Cotisations à l'Urssaf|4|64|645|6451|64510|645100|0|600000|645000|0|ENFANT|64|645|0|0|645|64645
+6452|Cotisations aux mutuelles|4|64|645|6452|64520|645200|0|600000|645000|0|ENFANT|64|645|0|0|645|64645
+6453|Cotisations aux caisses de retraites|4|64|645|6453|64530|645300|0|600000|645000|0|ENFANT|64|645|0|0|645|64645
+6454|Cotisations aux Assedic|4|64|645|6454|64540|645400|0|600000|645000|0|ENFANT|64|645|0|0|645|64645
+6458|Cotisations aux autres organismes sociaux|4|64|645|6458|64580|645800|0|600000|645000|0|ENFANT|64|645|0|0|645|64645
+6471|Prestations directes|4|64|647|6471|64710|647100|0|600000|645000|0|ENFANT|64|647|0|0|647|64647
+6472|Versements aux comités d'entreprise et d'établissement|4|64|647|6472|64720|647200|0|600000|645000|0|ENFANT|64|647|0|0|647|64647
+6473|Versements aux comités d'hygiène et de sécurité|4|64|647|6473|64730|647300|0|600000|645000|0|ENFANT|64|647|0|0|647|64647
+6474|Versements aux autres œuvres sociales|4|64|647|6474|64740|647400|0|600000|645000|0|ENFANT|64|647|0|0|647|64647
+6475|Médecine du travail, pharmacie|4|64|647|6475|64750|647500|0|600000|645000|0|ENFANT|64|647|0|0|647|64647
+6511|Redevances pour concessions, brevets, licences, marques, procédés, logiciels|4|65|651|6511|65110|651100|0|600000|650000|0|ENFANT|65|651|0|0|651|65651
+6516|Droits d'auteur et de reproduction|4|65|651|6516|65160|651600|0|600000|650000|0|ENFANT|65|651|0|0|651|65651
+6518|Autres droits et valeurs similaires|4|65|651|6518|65180|651800|0|600000|650000|0|ENFANT|65|651|0|0|651|65651
+6541|Créances de l'exercice|4|65|654|6541|65410|654100|0|600000|650000|0|ENFANT|65|654|0|0|654|65654
+6544|Créances des exercices antérieurs|4|65|654|6544|65440|654400|0|600000|650000|0|ENFANT|65|654|0|0|654|65654
+6551|Quote-part de bénéfice transférée (comptabilité du gérant)|4|65|655|6551|65510|655100|0|600000|655000|0|ENFANT|65|655|0|0|655|65655
+6555|Quote-part de perte supportée (comptabilité des associés non gérants)|4|65|655|6555|65550|655500|0|600000|655000|0|ENFANT|65|655|0|0|655|65655
+6611|Intérêts des emprunts et dettes|4|66|661|6611|66110|661100|0|600000|660000|0|PARENT|66|661|0|0|661|66661
+6615|Intérêts des comptes courants et des dépôts créditeurs|4|66|661|6615|66150|661500|0|600000|660000|0|ENFANT|66|661|0|0|661|66661
+6616|Intérêts bancaires et sur opérations de financement (escompte,...)|4|66|661|6616|66160|661600|0|600000|660000|0|ENFANT|66|661|0|0|661|66661
+6617|Intérêts des obligations cautionnées|4|66|661|6617|66170|661700|0|600000|660000|0|ENFANT|66|661|0|0|661|66661
+6618|Intérêts des autres dettes|4|66|661|6618|66180|661800|0|600000|660000|0|PARENT|66|661|0|0|661|66661
+6711|Pénalités sur marchés (et dédits payés sur achats et ventes)|4|67|671|6711|67110|671100|0|600000|0|670000|ENFANT|67|671|0|0|671|67671
+6712|Pénalités, amendes fiscales et pénales|4|67|671|6712|67120|671200|0|600000|0|670000|ENFANT|67|671|0|0|671|67671
+6713|Dons, libéralités|4|67|671|6713|67130|671300|0|600000|0|670000|ENFANT|67|671|0|0|671|67671
+6714|Créances devenues irrécouvrables dans l'exercice|4|67|671|6714|67140|671400|0|600000|0|670000|ENFANT|67|671|0|0|671|67671
+6715|Subventions accordées|4|67|671|6715|67150|671500|0|600000|0|670000|ENFANT|67|671|0|0|671|67671
+6717|Rappel d'impôts (autres qu'impôts sur les bénéfices)|4|67|671|6717|67170|671700|0|600000|0|670000|ENFANT|67|671|0|0|671|67671
+6718|Autres charges exceptionnelles sur opérations de gestion|4|67|671|6718|67180|671800|0|600000|0|670000|ENFANT|67|671|0|0|671|67671
+6751|Immobilisations incorporelles|4|67|675|6751|67510|675100|0|600000|0|675000|ENFANT|67|675|0|0|675|67675
+6752|Immobilisations corporelles|4|67|675|6752|67520|675200|0|600000|0|675000|ENFANT|67|675|0|0|675|67675
+6756|Immobilisations financières|4|67|675|6756|67560|675600|0|600000|0|675000|ENFANT|67|675|0|0|675|67675
+6758|Autres éléments d'actif|4|67|675|6758|67580|675800|0|600000|0|675000|ENFANT|67|675|0|0|675|67675
+6781|Malis provenant de clauses d'indexation|4|67|678|6781|67810|678100|0|600000|0|675000|ENFANT|67|678|0|0|678|67678
+6782|Lots|4|67|678|6782|67820|678200|0|600000|0|675000|ENFANT|67|678|0|0|678|67678
+6783|Malis provenant du rachat par l'entreprise d'actions et obligations émises par elle-même|4|67|678|6783|67830|678300|0|600000|0|675000|ENFANT|67|678|0|0|678|67678
+6788|Charges exceptionnelles diverses|4|67|678|6788|67880|678800|0|600000|0|675000|ENFANT|67|678|0|0|678|67678
+6811|Dotations aux amortissements sur immobilisations incorporelles et corporelles|4|68|681|6811|68110|681100|0|600000|680000|0|PARENT|68|681|0|0|681|68681
+6812|Dotations aux amortissements des charges d'exploitation à répartir|4|68|681|6812|68120|681200|0|600000|680000|0|ENFANT|68|681|0|0|681|68681
+6815|Dotations aux provisions pour risques et charges d'exploitation|4|68|681|6815|68150|681500|0|600000|681500|0|ENFANT|68|681|0|0|681|68681
+6816|Dotations aux dépréciations des immobilisations incorporelles et corporelles|4|68|681|6816|68160|681600|0|600000|681600|0|PARENT|68|681|0|0|681|68681
+6817|Dotations aux provisions pour dépréciation des actifs circulants|4|68|681|6817|68170|681700|0|600000|681700|0|PARENT|68|681|0|0|681|68681
+6861|Dotations aux amortissements des primes de remboursement des obligations|4|68|686|6861|68610|686100|0|600000|686000|0|ENFANT|68|686|0|0|686|68686
+6865|Dotations aux provisions pour risques et charges financiers|4|68|686|6865|68650|686500|0|600000|686000|0|ENFANT|68|686|0|0|686|68686
+6866|Dotations aux provisions pour dépréciation des éléments financiers|4|68|686|6866|68660|686600|0|600000|686000|0|PARENT|68|686|0|0|686|68686
+6868|Autres dotations|4|68|686|6868|68680|686800|0|600000|686000|0|ENFANT|68|686|0|0|686|68686
+6871|Dotations aux amortissements exceptionnels des immobilisations|4|68|687|6871|68710|687100|0|600000|0|687000|ENFANT|68|687|0|0|687|68687
+6872|Dotations aux provisions réglementées (immobilisations)|4|68|687|6872|68720|687200|0|600000|0|687000|PARENT|68|687|0|0|687|68687
+6873|Dotations aux provisions réglementées (stocks)|4|68|687|6873|68730|687300|0|600000|0|687000|ENFANT|68|687|0|0|687|68687
+6874|Dotations aux autres provisions réglementées|4|68|687|6874|68740|687400|0|600000|0|687000|ENFANT|68|687|0|0|687|68687
+6875|Dotations aux provisions pour risques et charges exceptionnels|4|68|687|6875|68750|687500|0|600000|0|687000|ENFANT|68|687|0|0|687|68687
+6876|Dotations aux dépréciations exceptionnelles|4|68|687|6876|68760|687600|0|600000|0|687000|ENFANT|68|687|0|0|687|68687
+6951|Impôts dus en France|4|69|695|6951|69510|695100|0|600000|0|695000|ENFANT|69|695|0|0|695|69695
+6952|Contribution additionnelle à l'impôt sur les bénéfices|4|69|695|6952|69520|695200|0|600000|0|695000|ENFANT|69|695|0|0|695|69695
+6954|Impôts dus à l'étranger|4|69|695|6954|69540|695400|0|600000|0|695000|ENFANT|69|695|0|0|695|69695
+6981|Intégration fiscale - Charges|4|69|698|6981|69810|698100|0|600000|0|695000|ENFANT|69|698|0|0|698|69698
+6989|Intégration fiscale - Produits|4|69|698|6989|69890|698900|0|600000|0|695000|ENFANT|69|698|0|0|698|69698
+7011|Produits finis (ou groupe) A|4|70|701|7011|70110|701100|0|600000|700000|0|ENFANT|70|701|0|0|701|70701
+7012|Produits finis (ou groupe) B|4|70|701|7012|70120|701200|0|600000|701200|0|ENFANT|70|701|0|0|701|70701
+7041|Travaux de catégorie (ou activité) A|4|70|704|7041|70410|704100|0|600000|704000|0|ENFANT|70|704|0|0|704|70704
+7042|Travaux de catégorie (ou activité) B|4|70|704|7042|70420|704200|0|600000|704200|0|ENFANT|70|704|0|0|704|70704
+7071|Marchandises (ou groupe) A|4|70|707|7071|70710|707100|0|600000|707000|0|ENFANT|70|707|0|0|707|70707
+7072|Marchandises (ou groupe) B|4|70|707|7072|70720|707200|0|600000|707200|0|ENFANT|70|707|0|0|707|70707
+7081|Produits des services exploités dans l'intérêt du personnel|4|70|708|7081|70810|708100|0|600000|708000|0|ENFANT|70|708|0|0|708|70708
+7082|Commissions et courtages|4|70|708|7082|70820|708200|0|600000|708200|0|ENFANT|70|708|0|0|708|70708
+7083|Locations diverses|4|70|708|7083|70830|708300|0|600000|708300|0|ENFANT|70|708|0|0|708|70708
+7084|Mise à disposition de personnel facturée|4|70|708|7084|70840|708400|0|600000|708400|0|ENFANT|70|708|0|0|708|70708
+7085|Ports et frais accessoires facturés|4|70|708|7085|70850|708500|0|600000|708500|0|ENFANT|70|708|0|0|708|70708
+7086|Bonis sur reprises d'emballages consignés|4|70|708|7086|70860|708600|0|600000|708600|0|ENFANT|70|708|0|0|708|70708
+7087|Bonifications obtenues des clients et primes sur ventes|4|70|708|7087|70870|708700|0|600000|708700|0|ENFANT|70|708|0|0|708|70708
+7088|Autres produits d'activités annexes (cessions d'approvisionnements)|4|70|708|7088|70880|708800|0|600000|708800|0|ENFANT|70|708|0|0|708|70708
+7091|sur ventes de produits finis|4|70|709|7091|70910|709100|0|600000|709000|0|ENFANT|70|709|0|0|709|70709
+7092|sur ventes de produits intermédiaires|4|70|709|7092|70920|709200|0|600000|709200|0|ENFANT|70|709|0|0|709|70709
+7094|sur travaux|4|70|709|7094|70940|709400|0|600000|709400|0|ENFANT|70|709|0|0|709|70709
+7095|sur études|4|70|709|7095|70950|709500|0|600000|709500|0|ENFANT|70|709|0|0|709|70709
+7096|sur prestations de services|4|70|709|7096|70960|709600|0|600000|709600|0|ENFANT|70|709|0|0|709|70709
+7097|sur ventes de marchandises|4|70|709|7097|70970|709700|0|600000|709700|0|ENFANT|70|709|0|0|709|70709
+7098|sur produits des activités annexes|4|70|709|7098|70980|709800|0|600000|709800|0|ENFANT|70|709|0|0|709|70709
+7133|Variation des en-cours de production de biens|4|71|713|7133|71330|713300|0|600000|710000|0|PARENT|71|713|0|0|713|71713
+7134|Variation des en-cours de production de services|4|71|713|7134|71340|713400|0|600000|710000|0|PARENT|71|713|0|0|713|71713
+7135|Variation des stocks de produits|4|71|713|7135|71350|713500|0|600000|710000|0|PARENT|71|713|0|0|713|71713
+7511|Redevances pour concessions, brevets, licences, marques, procédés, logiciels|4|75|751|7511|75110|751100|0|600000|750000|0|ENFANT|75|751|0|0|751|75751
+7516|Droits d'auteur et de reproduction|4|75|751|7516|75160|751600|0|600000|750000|0|ENFANT|75|751|0|0|751|75751
+7518|Autres droits et valeurs similaires|4|75|751|7518|75180|751800|0|600000|750000|0|ENFANT|75|751|0|0|751|75751
+7551|Quote-part de perte transférée (comptabilité du gérant)|4|75|755|7551|75510|755100|0|600000|755000|0|ENFANT|75|755|0|0|755|75755
+7555|Quote-part de bénéfice attribuée (comptabilité des associés non-gérants)|4|75|755|7555|75550|755500|0|600000|755000|0|ENFANT|75|755|0|0|755|75755
+7611|Revenus des titres de participation|4|76|761|7611|76110|761100|0|600000|760000|0|ENFANT|76|761|0|0|761|76761
+7616|Revenus sur autres formes de participation|4|76|761|7616|76160|761600|0|600000|760000|0|ENFANT|76|761|0|0|761|76761
+7617|Revenus des créances rattachées à des participations|4|76|761|7617|76170|761700|0|600000|760000|0|ENFANT|76|761|0|0|761|76761
+7621|Revenus des titres immobilisés|4|76|762|7621|76210|762100|0|600000|762000|0|ENFANT|76|762|0|0|762|76762
+7626|Revenus des prêts|4|76|762|7626|76260|762600|0|600000|762000|0|ENFANT|76|762|0|0|762|76762
+7627|Revenus des créances immobilisées|4|76|762|7627|76270|762700|0|600000|762000|0|ENFANT|76|762|0|0|762|76762
+7631|Revenus des créances commerciales|4|76|763|7631|76310|763100|0|600000|763000|0|ENFANT|76|763|0|0|763|76763
+7638|Revenus des créances diverses|4|76|763|7638|76380|763800|0|600000|763000|0|ENFANT|76|763|0|0|763|76763
+7711|Dédits et pénalités perçus sur achats et sur ventes|4|77|771|7711|77110|771100|0|600000|0|770000|ENFANT|77|771|0|0|771|77771
+7713|Libéralités reçues|4|77|771|7713|77130|771300|0|600000|0|770000|ENFANT|77|771|0|0|771|77771
+7714|Rentrées sur créances amorties|4|77|771|7714|77140|771400|0|600000|0|770000|ENFANT|77|771|0|0|771|77771
+7715|Subventions d'équilibre|4|77|771|7715|77150|771500|0|600000|0|770000|ENFANT|77|771|0|0|771|77771
+7717|Dégrèvements d'impôts autres qu'impôts sur les bénéfices|4|77|771|7717|77170|771700|0|600000|0|770000|ENFANT|77|771|0|0|771|77771
+7718|Autres produits exceptionnels sur opérations de gestion|4|77|771|7718|77180|771800|0|600000|0|770000|ENFANT|77|771|0|0|771|77771
+7751|Immobilisations incorporelles|4|77|775|7751|77510|775100|0|600000|0|775000|ENFANT|77|775|0|0|775|77775
+7752|Immobilisations corporelles|4|77|775|7752|77520|775200|0|600000|0|775000|ENFANT|77|775|0|0|775|77775
+7756|Immobilisations financières|4|77|775|7756|77560|775600|0|600000|0|775000|ENFANT|77|775|0|0|775|77775
+7758|Autres éléments d'actif|4|77|775|7758|77580|775800|0|600000|0|775000|ENFANT|77|775|0|0|775|77775
+7781|Bonis provenant de clauses d'indexation|4|77|778|7781|77810|778100|0|600000|0|775000|ENFANT|77|778|0|0|778|77778
+7782|Lots|4|77|778|7782|77820|778200|0|600000|0|775000|ENFANT|77|778|0|0|778|77778
+7783|Bonis provenant du rachat par l'entreprise d'actions et d'obligations émises par elle-même|4|77|778|7783|77830|778300|0|600000|0|775000|ENFANT|77|778|0|0|778|77778
+7788|Produits exceptionnels divers|4|77|778|7788|77880|778800|0|600000|0|775000|ENFANT|77|778|0|0|778|77778
+7811|Reprises sur amortissements des immobilisations incorporelles et corporelles|4|78|781|7811|78110|781100|0|600000|780000|0|PARENT|78|781|0|0|781|78781
+7815|Reprises sur provisions pour risques et charges d'exploitation|4|78|781|7815|78150|781500|0|600000|780000|0|ENFANT|78|781|0|0|781|78781
+7816|Reprises sur dépréciations des immobilisations incorporelles et  corporelles|4|78|781|7816|78160|781600|0|600000|780000|0|PARENT|78|781|0|0|781|78781
+7817|Reprises sur provisions pour dépréciation des actifs circulants|4|78|781|7817|78170|781700|0|600000|780000|0|PARENT|78|781|0|0|781|78781
+7865|Reprises sur provisions pour risques et charges financiers|4|78|786|7865|78650|786500|0|600000|786000|0|ENFANT|78|786|0|0|786|78786
+7866|Reprises sur provisions pour dépréciation des éléments financiers|4|78|786|7866|78660|786600|0|600000|786000|0|PARENT|78|786|0|0|786|78786
+7872|Reprises sur provisions réglementées (immobilisations)|4|78|787|7872|78720|787200|0|600000|0|787000|PARENT|78|787|0|0|787|78787
+7873|Reprises sur provisions réglementées (stocks)|4|78|787|7873|78730|787300|0|600000|0|787000|ENFANT|78|787|0|0|787|78787
+7874|Reprises sur autres provisions réglementées|4|78|787|7874|78740|787400|0|600000|0|787000|ENFANT|78|787|0|0|787|78787
+7875|Reprises sur provisions pour risques et charges exceptionnels|4|78|787|7875|78750|787500|0|600000|0|787000|ENFANT|78|787|0|0|787|78787
+7876|Reprises sur dépréciations exceptionnelles|4|78|787|7876|78760|787600|0|600000|0|787000|ENFANT|78|787|0|0|787|78787
+8011|Avals, cautions, garanties|4|80|801|8011|80110|801100|0|0|0|0|ENFANT|80|801|0|0|801|80801
+8014|Effets circulant sous l'endos de l'entité|4|80|801|8014|80140|801400|0|0|0|0|ENFANT|80|801|0|0|801|80801
+8016|Redevances crédit-bail restant à courir|4|80|801|8016|80160|801600|0|0|0|0|PARENT|80|801|0|0|801|80801
+8018|Autres engagements donnés|4|80|801|8018|80180|801800|0|0|0|0|ENFANT|80|801|0|0|801|80801
+8021|Avals, cautions, garanties|4|80|802|8021|80210|802100|0|0|0|0|ENFANT|80|802|0|0|802|80802
+8024|Créances escomptées non échues|4|80|802|8024|80240|802400|0|0|0|0|ENFANT|80|802|0|0|802|80802
+8026|Engagements reçus pour utilisation en crédit-bail|4|80|802|8026|80260|802600|0|0|0|0|PARENT|80|802|0|0|802|80802
+8028|Autres engagements reçus|4|80|802|8028|80280|802800|0|0|0|0|ENFANT|80|802|0|0|802|80802
+8091|Contrepartie 801|4|80|809|8091|80910|809100|0|0|0|0|ENFANT|80|809|0|0|809|80809
+8092|Contrepartie 802|4|80|809|8092|80920|809200|0|0|0|0|ENFANT|80|809|0|0|809|80809
+10131|Capital non amorti|5|10|101|1013|10131|101310|0|100000|0|0|ENFANT|10|101|1013|0|1013|101011013
+10132|Capital amorti|5|10|101|1013|10132|101320|0|100000|0|0|ENFANT|10|101|1013|0|1013|101011013
+10611|Réserve légale proprement dite|5|10|106|1061|10611|106110|0|106000|0|0|ENFANT|10|106|1061|0|1061|101061061
+10612|Plus-values nettes à long terme|5|10|106|1061|10612|106120|0|106000|0|0|ENFANT|10|106|1061|0|1061|101061061
+10641|Plus-values nettes à long terme|5|10|106|1064|10641|106410|0|212800|0|0|ENFANT|10|106|1064|0|1064|101061064
+10643|Réserves consécutives à l'octroi de subventions d'investissement|5|10|106|1064|10643|106430|0|106400|0|0|ENFANT|10|106|1064|0|1064|101061064
+10648|Autres réserves réglementées|5|10|106|1064|10648|106480|0|106400|0|0|ENFANT|10|106|1064|0|1064|101061064
+10681|Réserve de propre assureur|5|10|106|1068|10681|106810|0|106800|0|0|ENFANT|10|106|1068|0|1068|101061068
+10688|Réserves diverses|5|10|106|1068|10688|106880|0|106800|0|0|ENFANT|10|106|1068|0|1068|101061068
+13911|Etat|5|13|139|1391|13911|139110|0|130000|0|0|ENFANT|13|139|1391|0|1391|131391391
+13912|Régions|5|13|139|1391|13912|139120|0|130000|0|0|ENFANT|13|139|1391|0|1391|131391391
+13913|Départements|5|13|139|1391|13913|139130|0|130000|0|0|ENFANT|13|139|1391|0|1391|131391391
+13914|Communes|5|13|139|1391|13914|139140|0|130000|0|0|ENFANT|13|139|1391|0|1391|131391391
+13915|Collectivités publiques|5|13|139|1391|13915|139150|0|130000|0|0|ENFANT|13|139|1391|0|1391|131391391
+13916|Entreprises publiques|5|13|139|1391|13916|139160|0|130000|0|0|ENFANT|13|139|1391|0|1391|131391391
+13917|Entreprises et organismes privés|5|13|139|1391|13917|139170|0|130000|0|0|ENFANT|13|139|1391|0|1391|131391391
+13918|Autres|5|13|139|1391|13918|139180|0|130000|0|0|ENFANT|13|139|1391|0|1391|131391391
+16881|sur emprunts obligataires convertibles|5|16|168|1688|16881|168810|0|168800|0|0|ENFANT|16|168|1688|0|1688|161681688
+16883|sur autres emprunts obligataires|5|16|168|1688|16883|168830|0|168830|0|0|ENFANT|16|168|1688|0|1688|161681688
+16884|sur emprunts auprès des établissements de crédit|5|16|168|1688|16884|168840|0|168840|0|0|ENFANT|16|168|1688|0|1688|161681688
+16885|sur dépôts et cautionnements reçus|5|16|168|1688|16885|168850|0|168850|0|0|ENFANT|16|168|1688|0|1688|161681688
+16886|sur participation des salariés aux résultats|5|16|168|1688|16886|168860|0|168860|0|0|ENFANT|16|168|1688|0|1688|161681688
+16887|sur emprunts et dettes assortis de conditions particulières|5|16|168|1688|16887|168870|0|168860|0|0|ENFANT|16|168|1688|0|1688|161681688
+16888|sur autres emprunts et dettes assimilées|5|16|168|1688|16888|168880|0|168860|0|0|ENFANT|16|168|1688|0|1688|161681688
+20121|Frais de prospection|5|20|201|2012|20121|201210|200000|0|0|0|ENFANT|20|201|2012|0|2012|202012012
+20122|Frais de publicité|5|20|201|2012|20122|201220|200000|0|0|0|ENFANT|20|201|2012|0|2012|202012012
+21141|Carrières|5|21|211|2114|21141|211410|210000|0|0|0|ENFANT|21|211|2114|0|2114|212112114
+21151|Ensembles immobiliers industriels (a,b)|5|21|211|2115|21151|211510|210000|0|0|0|ENFANT|21|211|2115|0|2115|212112115
+21155|Ensembles immobiliers administratifs et commerciaux (a,b)|5|21|211|2115|21155|211550|210000|0|0|0|ENFANT|21|211|2115|0|2115|212112115
+21158|Autres ensembles immobiliers|5|21|211|2115|21158|211580|210000|0|0|0|PARENT|21|211|2115|0|2115|212112115
+21311|Ensembles immobiliers industriels (a,b)|5|21|213|2131|21311|213110|213000|0|0|0|ENFANT|21|213|2131|0|2131|212132131
+21315|Ensembles immobiliers administratifs et commerciaux (a,b)|5|21|213|2131|21315|213150|213000|0|0|0|ENFANT|21|213|2131|0|2131|212132131
+21318|Autres ensembles immobiliers|5|21|213|2131|21318|213180|213000|0|0|0|PARENT|21|213|2131|0|2131|212132131
+21381|Voies de terre|5|21|213|2138|21381|213810|213000|0|0|0|ENFANT|21|213|2138|0|2138|212132138
+21382|Voies de fer|5|21|213|2138|21382|213820|213000|0|0|0|ENFANT|21|213|2138|0|2138|212132138
+21383|Voies d'eau|5|21|213|2138|21383|213830|213000|0|0|0|ENFANT|21|213|2138|0|2138|212132138
+21384|Barrages|5|21|213|2138|21384|213840|213000|0|0|0|ENFANT|21|213|2138|0|2138|212132138
+21385|Pistes d'aérodromes|5|21|213|2138|21385|213850|213000|0|0|0|ENFANT|21|213|2138|0|2138|212132138
+21511|sur sol propre|5|21|215|2151|21511|215110|215000|0|0|0|ENFANT|21|215|2151|0|2151|212152151
+21514|sur sol d'autrui|5|21|215|2151|21514|215140|215000|0|0|0|ENFANT|21|215|2151|0|2151|212152151
+21531|sur sol propre|5|21|215|2153|21531|215310|215000|0|0|0|ENFANT|21|215|2153|0|2153|212152153
+21534|sur sol d'autrui|5|21|215|2153|21534|215340|215000|0|0|0|ENFANT|21|215|2153|0|2153|212152153
+27682|sur titres immobilisés (droit de créance)|5|27|276|2768|27682|276820|276800|0|0|0|ENFANT|27|276|2768|0|2768|272762768
+27684|sur prêts|5|27|276|2768|27684|276840|276840|0|0|0|ENFANT|27|276|2768|0|2768|272762768
+27685|sur dépôts et cautionnements|5|27|276|2768|27685|276850|276850|0|0|0|ENFANT|27|276|2768|0|2768|272762768
+27688|sur créances diverses|5|27|276|2768|27688|276880|276850|0|0|0|ENFANT|27|276|2768|0|2768|272762768
+40971|Fournisseurs d'exploitation|5|40|409|4097|40971|409710|409600|0|0|0|ENFANT|40|409|4097|0|4097|404094097
+40974|Fournisseurs d'immobilisations|5|40|409|4097|40974|409740|409600|0|0|0|ENFANT|40|409|4097|0|4097|404094097
+44551|T.V.A. à décaisser|5|44|445|4455|44551|445510|440000|440000|0|0|ENFANT|44|445|4455|0|4455|444454455
+44558|Taxes assimilées à la T.V.A.|5|44|445|4455|44558|445580|440000|440000|0|0|ENFANT|44|445|4455|0|4455|444454455
+44562|T.V.A. sur immobilisations|5|44|445|4456|44562|445620|440000|440000|0|0|ENFANT|44|445|4456|0|4456|444454456
+44563|T.V.A. transférée par d'autres entreprises|5|44|445|4456|44563|445630|440000|440000|0|0|ENFANT|44|445|4456|0|4456|444454456
+44566|T.V.A. sur autres biens et services|5|44|445|4456|44566|445660|440000|440000|0|0|ENFANT|44|445|4456|0|4456|444454456
+44567|Crédit de T.V.A. à reporter|5|44|445|4456|44567|445670|440000|440000|0|0|ENFANT|44|445|4456|0|4456|444454456
+44568|Taxes assimilées à la T.V.A.|5|44|445|4456|44568|445680|440000|440000|0|0|ENFANT|44|445|4456|0|4456|444454456
+44571|T.V.A. collectée|5|44|445|4457|44571|445710|440000|440000|0|0|ENFANT|44|445|4457|0|4457|444454457
+44578|Taxes assimilées à la T.V.A.|5|44|445|4457|44578|445780|440000|440000|0|0|ENFANT|44|445|4457|0|4457|444454457
+44581|Acomptes - Régime simplifié d'imposition|5|44|445|4458|44581|445810|440000|440000|0|0|ENFANT|44|445|4458|0|4458|444454458
+44582|Acomptes - Régime du forfait|5|44|445|4458|44582|445820|440000|440000|0|0|ENFANT|44|445|4458|0|4458|444454458
+44583|Remboursement de taxes sur le chiffre d'affaires demandé|5|44|445|4458|44583|445830|440000|440000|0|0|ENFANT|44|445|4458|0|4458|444454458
+44584|T.V.A. récupérée d'avance|5|44|445|4458|44584|445840|440000|440000|0|0|ENFANT|44|445|4458|0|4458|444454458
+44586|Taxes sur le chiffre d'affaires sur factures non parvenues|5|44|445|4458|44586|445860|440000|440000|0|0|ENFANT|44|445|4458|0|4458|444454458
+44587|Taxes sur le chiffre d'affaires sur factures à établir|5|44|445|4458|44587|445870|440000|440000|0|0|ENFANT|44|445|4458|0|4458|444454458
+45611|Apports en nature|5|45|456|4561|45611|456110|455000|455000|0|0|ENFANT|45|456|4561|0|4561|454564561
+45615|Apports en numéraire|5|45|456|4561|45615|456150|455000|455000|0|0|ENFANT|45|456|4561|0|4561|454564561
+45621|Actionnaires - Capital souscrit et appelé, non versé|5|45|456|4562|45621|456210|456200|455000|0|0|ENFANT|45|456|4562|0|4562|454564562
+45625|Associés - Capital appelé, non versé|5|45|456|4562|45625|456250|456200|455000|0|0|ENFANT|45|456|4562|0|4562|454564562
+60211|Matières (ou groupe) C|5|60|602|6021|60211|602110|0|600000|600000|0|ENFANT|60|602|6021|0|6021|606026021
+60212|Matières (ou groupe) D|5|60|602|6021|60212|602120|0|600000|600000|0|ENFANT|60|602|6021|0|6021|606026021
+60221|Combustibles|5|60|602|6022|60221|602210|0|600000|600000|0|ENFANT|60|602|6022|0|6022|606026022
+60222|Produits d'entretien|5|60|602|6022|60222|602220|0|600000|600000|0|ENFANT|60|602|6022|0|6022|606026022
+60223|Fournitures d'atelier et d'usine|5|60|602|6022|60223|602230|0|600000|600000|0|ENFANT|60|602|6022|0|6022|606026022
+60224|Fournitures de magasin|5|60|602|6022|60224|602240|0|600000|600000|0|ENFANT|60|602|6022|0|6022|606026022
+60225|Fourniture de bureau|5|60|602|6022|60225|602250|0|600000|600000|0|ENFANT|60|602|6022|0|6022|606026022
+60261|Emballages perdus|5|60|602|6026|60261|602610|0|600000|600000|0|ENFANT|60|602|6026|0|6026|606026026
+60265|Emballages récupérables non identifiables|5|60|602|6026|60265|602650|0|600000|600000|0|ENFANT|60|602|6026|0|6026|606026026
+60267|Emballages à usage mixte|5|60|602|6026|60267|602670|0|600000|600000|0|ENFANT|60|602|6026|0|6026|606026026
+61636|sur achats|5|61|616|6163|61636|616360|0|600000|616000|0|ENFANT|61|616|6163|0|6163|616166163
+61637|sur ventes|5|61|616|6163|61637|616370|0|600000|616000|0|ENFANT|61|616|6163|0|6163|616166163
+61638|sur autres biens|5|61|616|6163|61638|616380|0|600000|616000|0|ENFANT|61|616|6163|0|6163|616166163
+63511|Taxe professionnelle|5|63|635|6351|63511|635110|0|600000|635000|0|ENFANT|63|635|6351|0|6351|636356351
+63512|Taxes foncières|5|63|635|6351|63512|635120|0|600000|635000|0|ENFANT|63|635|6351|0|6351|636356351
+63513|Autres impôts locaux|5|63|635|6351|63513|635130|0|600000|635000|0|ENFANT|63|635|6351|0|6351|636356351
+63514|Taxe sur les véhicules des sociétés|5|63|635|6351|63514|635140|0|600000|635000|0|ENFANT|63|635|6351|0|6351|636356351
+63541|Droits de mutation|5|63|635|6354|63541|635410|0|600000|635000|0|ENFANT|63|635|6354|0|6354|636356354
+66116|des emprunts et dettes assimilées|5|66|661|6611|66116|661160|0|600000|660000|0|ENFANT|66|661|6611|0|6611|666616611
+66117|des dettes rattachées à des participations|5|66|661|6611|66117|661170|0|600000|660000|0|ENFANT|66|661|6611|0|6611|666616611
+66181|des dettes commerciales|5|66|661|6618|66181|661810|0|600000|660000|0|ENFANT|66|661|6618|0|6618|666616618
+66188|des dettes diverses|5|66|661|6618|66188|661880|0|600000|660000|0|ENFANT|66|661|6618|0|6618|666616618
+68111|Immobilisations incorporelles|5|68|681|6811|68111|681110|0|600000|680000|0|ENFANT|68|681|6811|0|6811|686816811
+68112|Immobilisations corporelles|5|68|681|6811|68112|681120|0|600000|680000|0|ENFANT|68|681|6811|0|6811|686816811
+68161|Immobilisations incorporelles|5|68|681|6816|68161|681610|0|600000|681600|0|ENFANT|68|681|6816|0|6816|686816816
+68162|Immobilisations corporelles|5|68|681|6816|68162|681620|0|600000|681600|0|ENFANT|68|681|6816|0|6816|686816816
+68173|Stocks et en-cours|5|68|681|6817|68173|681730|0|600000|681700|0|ENFANT|68|681|6817|0|6817|686816817
+68174|Créances|5|68|681|6817|68174|681740|0|600000|681700|0|ENFANT|68|681|6817|0|6817|686816817
+68662|Immobilisations financières|5|68|686|6866|68662|686620|0|600000|686000|0|ENFANT|68|686|6866|0|6866|686866866
+68665|Valeurs mobilières de placement|5|68|686|6866|68665|686650|0|600000|686000|0|ENFANT|68|686|6866|0|6866|686866866
+68725|Amortissements dérogatoires|5|68|687|6872|68725|687250|0|600000|0|687000|ENFANT|68|687|6872|0|6872|686876872
+71331|Produits en cours|5|71|713|7133|71331|713310|0|600000|710000|0|ENFANT|71|713|7133|0|7133|717137133
+71335|Travaux en cours|5|71|713|7133|71335|713350|0|600000|710000|0|ENFANT|71|713|7133|0|7133|717137133
+71341|Etudes en cours|5|71|713|7134|71341|713410|0|600000|710000|0|ENFANT|71|713|7134|0|7134|717137134
+71345|Prestations de services en cours|5|71|713|7134|71345|713450|0|600000|710000|0|ENFANT|71|713|7134|0|7134|717137134
+71351|Produits intermédiaires|5|71|713|7135|71351|713510|0|600000|710000|0|ENFANT|71|713|7135|0|7135|717137135
+71355|Produits finis|5|71|713|7135|71355|713550|0|600000|710000|0|ENFANT|71|713|7135|0|7135|717137135
+71358|Produits résiduels|5|71|713|7135|71358|713580|0|600000|710000|0|ENFANT|71|713|7135|0|7135|717137135
+78111|Immobilisations incorporelles|5|78|781|7811|78111|781110|0|600000|780000|0|ENFANT|78|781|7811|0|7811|787817811
+78112|Immobilisations corporelles|5|78|781|7811|78112|781120|0|600000|780000|0|ENFANT|78|781|7811|0|7811|787817811
+78161|Immobilisations incorporelles|5|78|781|7816|78161|781610|0|600000|780000|0|ENFANT|78|781|7816|0|7816|787817816
+78162|Immobilisations corporelles|5|78|781|7816|78162|781620|0|600000|780000|0|ENFANT|78|781|7816|0|7816|787817816
+78173|Stocks et en-cours|5|78|781|7817|78173|781730|0|600000|780000|0|ENFANT|78|781|7817|0|7817|787817817
+78174|Créances|5|78|781|7817|78174|781740|0|600000|780000|0|ENFANT|78|781|7817|0|7817|787817817
+78662|Immobilisations financières|5|78|786|7866|78662|786620|0|600000|786000|0|ENFANT|78|786|7866|0|7866|787867866
+78665|Valeurs mobilières de placements|5|78|786|7866|78665|786650|0|600000|786000|0|ENFANT|78|786|7866|0|7866|787867866
+78725|Amortissements dérogatoires|5|78|787|7872|78725|787250|0|600000|0|787000|ENFANT|78|787|7872|0|7872|787877872
+78726|Provision spéciale de réévaluation|5|78|787|7872|78726|787260|0|600000|0|787000|ENFANT|78|787|7872|0|7872|787877872
+78727|Plus-values réinvesties|5|78|787|7872|78727|787270|0|600000|0|787000|ENFANT|78|787|7872|0|7872|787877872
+80161|Crédit-bail mobilier|5|80|801|8016|80161|801610|0|0|0|0|ENFANT|80|801|8016|0|8016|808018016
+80165|Crédit-bail immobilier|5|80|801|8016|80165|801650|0|0|0|0|ENFANT|80|801|8016|0|8016|808018016
+80261|Crédit-bail mobilier|5|80|802|8026|80261|802610|0|0|0|0|ENFANT|80|802|8026|0|8026|808028026
+80265|Crédit-bail immobilier|5|80|802|8026|80265|802650|0|0|0|0|ENFANT|80|802|8026|0|8026|808028026
+211581|Affectés aux opérations professionnelles (a,b)|6|21|211|2115|21158|211581|210000|0|0|0|ENFANT|21|211|2115|21158|21158|21211211521158
+211588|Affectés aux opérations non professionnelles (a,b)|6|21|211|2115|21158|211588|210000|0|0|0|ENFANT|21|211|2115|21158|21158|21211211521158
+213181|Affectés aux opérations professionnelles (a,b)|6|21|213|2131|21318|213181|213000|0|0|0|ENFANT|21|213|2131|21318|21318|21213213121318
+213188|Affectés aux opérations non professionnelles (a,b)|6|21|213|2131|21318|213188|213000|0|0|0|ENFANT|21|213|2131|21318|21318|21213213121318
